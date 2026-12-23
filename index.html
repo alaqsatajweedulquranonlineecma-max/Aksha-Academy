@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Al-Aqsa Tajweed-ul-Quran Online and Offline Academy</title>
+<meta name="claude:search" content="Website for Al-Aqsa Tajweed-ul-Quran Online and Offline Academy, a Quran academy offering live online classes worldwide and in-person classes. Visitors browse courses (Noorani Qaida, Nazra, Tajweed, Hifz, Tafseer), see how classes work, and request a free trial. Deep emerald and gold design with Islamic geometric patterns. Similar to an international Quran learning institute site. Includes a New Student Admission form, a Parent Feedback form, and a private admin area for staff.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f8f7;--surface:#ffffff;--ink:#12201e;--muted:#4b5f5b;--green:#0b4a42;--green2:#0e5a4f;--gold:#80600f;--line:#d7e0dd;--on-green:#f1f5f3;
+--serif:'Amiri','Traditional Arabic',Georgia,serif;--sans:'Figtree',system-ui,-apple-system,'Segoe UI',sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--sans)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--green);z-index:30}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--green);color:var(--on-green)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{font:700 1.1rem/1.2 var(--serif);text-decoration:none;letter-spacing:.01em}
+nav{display:flex;gap:18px;font-size:.92rem;overflow-x:auto}
+nav a{text-decoration:none;opacity:.9;white-space:nowrap}
+nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline;text-underline-offset:4px}
+nav{min-width:0;padding:6px 0}
+.hero{background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath d='M40 6l8 14 15-6-6 15 14 8-14 8 6 15-15-6-8 14-8-14-15 6 6-15-14-8 14-8-6-15 15 6z' fill='none' stroke='%23d9b25a' stroke-opacity='.22' stroke-width='1'/%3E%3C/svg%3E");color:var(--on-green);padding:64px 0 72px;text-align:center}
+.bism{font:400 clamp(1.6rem,5vw,2.4rem)/1.6 var(--serif);color:#e3c577;margin:0 0 8px}
+.iqra{font:700 clamp(5rem,24vw,11rem)/1 var(--serif);margin:0;color:#fff}
+h1{font:700 clamp(1.9rem,6vw,3.2rem)/1.15 var(--serif);margin:8px auto 14px;max-width:18ch}
+.hero p.lead{max-width:56ch;margin:0 auto 26px;font-size:1.08rem;opacity:.92}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid #e3c577}
+.btn.gold{background:#e3c577;color:#10261f}
+.btn.ghost{color:#fff}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;margin-top:34px;font-size:.95rem;opacity:.9}
+section{padding:60px 0}
+h2{font:700 clamp(1.6rem,4.5vw,2.3rem)/1.2 var(--serif);margin:0 0 10px;color:var(--green2)}
+.sub{color:var(--muted);max-width:60ch;margin:0 0 30px}
+.courses{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border:1px solid var(--line);background:var(--surface)}
+.course{padding:24px;border:1px solid var(--line);margin:-.5px}
+.course .ar{font:700 1.7rem/1.3 var(--serif);color:var(--gold);display:block}
+.course h3{margin:4px 0 6px;font-size:1.1rem}
+.course p{margin:0;color:var(--muted);font-size:.95rem}
+.alt{background:var(--surface);border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px;counter-reset:s;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;padding-top:14px;border-top:3px solid var(--gold)}
+.steps li::before{content:"Step " counter(s);display:block;font-weight:700;color:var(--green2);margin-bottom:4px}
+.steps b{display:block;font-size:1.08rem;margin-bottom:4px}
+.steps span{color:var(--muted)}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.mode{padding:26px;border:1px solid var(--line);background:var(--bg)}
+.mode h3{font:700 1.4rem/1.2 var(--serif);margin:0 0 10px;color:var(--green2)}
+.mode ul{margin:0;padding-left:1.1em;color:var(--muted)}
+.mode li{margin:4px 0}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 30px}
+.why div{border-left:3px solid var(--gold);padding-left:14px}
+.why b{display:block;margin-bottom:2px}
+.why span{color:var(--muted);font-size:.95rem}
+.cta{background:var(--green);color:var(--on-green);text-align:center}
+.cta h2{color:#fff}
+.cta .sub{margin-inline:auto;color:#c7d6d2}
+footer{padding:26px 0;text-align:center;color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:10px;z-index:99}.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#admin{background:var(--surface);border-top:4px solid var(--gold)}
+#admin label{display:block;font-weight:700;margin:12px 0 0}
+#admin input,#admin select{display:block;width:100%;max-width:420px;min-height:46px;font:inherit;padding:8px 10px;border:2px solid var(--green2);background:var(--bg);color:var(--ink);border-radius:6px;margin-top:4px}
+.abtn{margin-top:16px;min-height:48px;padding:10px 20px;font:700 1rem var(--sans);background:var(--green2);color:#fff;border:0;border-radius:6px;cursor:pointer}
+#list{list-style:none;padding:0;margin:16px 0}
+.stu{border:2px solid var(--line);padding:14px 16px;margin:0 0 14px;border-radius:6px}
+.stu h4{margin:0 0 4px;font-size:1.15rem}.stu p{margin:4px 0}
+.hero{background-color:#fff;color:var(--ink);border-bottom:4px solid var(--gold)}.bism{color:var(--gold)}.iqra{color:var(--green2)}.btn{border-color:var(--gold)}.btn.ghost{color:var(--green2)}.btn:focus-visible{outline-color:var(--green2)}
+.pf label{display:block;font-weight:700;margin:12px 0 0}.pf input:not([type=checkbox]),.pf textarea,#admin textarea{display:block;width:100%;max-width:520px;font:inherit;padding:8px 10px;border:2px solid var(--green2);border-radius:6px;background:var(--bg);color:var(--ink);margin-top:4px}.pf fieldset{border:2px solid var(--line);border-radius:6px;margin-top:14px}.pf .chk{display:flex;gap:10px;align-items:center;font-weight:400;margin:6px 0}.pf .chk input{width:auto;min-height:0}.pf .msg{font-weight:700;color:var(--green2);min-height:1.6em}
+#adm-list,#fb-list{list-style:none;padding:0}
+.brand{font-size:.95rem;line-height:1.2;max-width:62%}.stu img{max-width:100%;max-height:260px;display:block;margin:8px 0}
+:root{--bg:#fff;--ink:#0d1b2e;--muted:#47566b;--green:#0b2a52;--green2:#0d6b4f;--line:#d5deea}
+h2,.brand{letter-spacing:.01em}.alt{background:#f3f7fc}.hero{border-bottom-color:#0d6b4f}h1{color:#0b2a52}.cta h2{color:#fff}
+#gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}#gal figure{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}#gal img{width:100%;height:180px;object-fit:cover;display:block}#gal figcaption{padding:10px 12px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="wrap">
+<a class="brand" href="#top">Al-Aqsa Tajweed-ul-Quran Online and Offline Academy</a>
+<nav><a href="#courses">Courses</a><a href="#how">How it works</a><a href="#modes">Online &amp; Offline</a><a href="#why">Why us</a><a href="#admission">Admission</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="main"><span id="top"></span>
+<div class="hero"><div class="wrap">
+<p class="bism" lang="ar" dir="rtl">بسم الله الرحمن الرحيم</p>
+<p class="iqra" lang="ar" dir="rtl">اقرأ</p>
+<h1>Learn the Quran with a teacher who listens</h1>
+<p class="lead">Al-Aqsa Tajweed-ul-Quran Online and Offline Academy teaches correct recitation, memorization and understanding, one-to-one and in small groups, for children and adults anywhere in the world.</p>
+<div class="btns"><a class="btn gold" href="#admission">Admission form</a><a class="btn ghost" href="https://wa.me/923191983192" target="_blank" rel="noopener">WhatsApp us</a></div>
+<div class="facts"><span>Live classes on Zoom</span><span>In-person classes</span><span>Boys, girls and adults</span><span>Flexible timings for every time zone</span></div>
+</div></div>
+
+<section id="courses"><div class="wrap">
+<h2>Our courses</h2>
+<p class="sub">Start at your level. Every student begins with a short assessment so the teacher can place them correctly.</p>
+<div class="courses">
+<div class="course"><span class="ar" lang="ar">القاعدة</span><h3>Noorani Qaida</h3><p>Arabic letters, sounds and basic rules. The first step for beginners and young children.</p></div>
+<div class="course"><span class="ar" lang="ar">ناظرة</span><h3>Nazra (Reading)</h3><p>Read the Quran fluently and with confidence, with the teacher correcting every mistake.</p></div>
+<div class="course"><span class="ar" lang="ar">تجويد</span><h3>Tajweed</h3><p>Pronounce every letter from its proper place and apply the rules of recitation.</p></div>
+<div class="course"><span class="ar" lang="ar">حفظ</span><h3>Hifz (Memorization)</h3><p>A steady plan for memorizing and revising, with daily review and monthly progress checks.</p></div>
+<div class="course"><span class="ar" lang="ar">تفسير</span><h3>Translation &amp; Tafseer</h3><p>Understand the meaning of what you recite, in simple language.</p></div>
+<div class="course"><span class="ar" lang="ar">دعاء</span><h3>Masnoon Duas &amp; Islamic Basics</h3><p>Daily duas, salah, and the basics of faith and good manners for children.</p></div>
+<div class="course"><span class="ar" lang="ar">السيرة</span><h3>Seerah of the Prophet ﷺ</h3><p>The life and character of the Prophet ﷺ, taught through clear and memorable lessons.</p></div>
+<div class="course"><span class="ar" lang="ar">التعليم</span><h3>Academic Tuition Support</h3><p>School subject support for Classes 1 to 10.</p></div>
+</div></div></section>
+
+<section id="how" class="alt"><div class="wrap">
+<h2>How it works</h2>
+<p class="sub">Joining takes a few minutes.</p>
+<ol class="steps">
+<li><b>Book a free trial</b><span>Tell us the student's age, level and your time zone.</span></li>
+<li><b>Meet your teacher</b><span>A short assessment shows where to start and which course fits.</span></li>
+<li><b>Learn on a fixed schedule</b><span>Classes run at the same time each week, with regular progress updates.</span></li>
+</ol>
+</div></section>
+
+<section id="modes"><div class="wrap">
+<h2>Online and offline classes</h2>
+<p class="sub">Choose what suits your family. You can also start online and move to in-person later.</p>
+<div class="modes">
+<div class="mode"><h3>Online</h3><ul><li>Live video classes from home</li><li>One-to-one or small group</li><li>Students from any country</li><li>Timings that match your time zone</li></ul></div>
+<div class="mode"><h3>Offline</h3><ul><li>In-person classes at the academy</li><li>Small batches for children and adults</li><li>Separate batches for boys and girls</li><li>Direct guidance from the teacher</li></ul></div>
+</div></div></section>
+
+<section id="why" class="alt"><div class="wrap">
+<h2>Why families choose us</h2>
+<p class="sub">&nbsp;</p>
+<div class="why">
+<div><b>Correct recitation first</b><span>Tajweed is taught from the very first lesson.</span></div>
+<div><b>Patient, qualified teachers</b><span>Gentle with children, respectful with adults.</span></div>
+<div><b>Clear progress</b><span>Parents and students see what was learned and what comes next.</span></div>
+<div><b>Safe and respectful</b><span>A calm learning space where every student feels comfortable.</span></div>
+</div></div></section>
