@@ -1,143 +1,1403 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Al-Aqsa Tajweed-ul-Quran Online and Offline Academy</title>
-<meta name="claude:search" content="Website for Al-Aqsa Tajweed-ul-Quran Online and Offline Academy, a Quran academy offering live online classes worldwide and in-person classes. Visitors browse courses (Noorani Qaida, Nazra, Tajweed, Hifz, Tafseer), see how classes work, and request a free trial. Deep emerald and gold design with Islamic geometric patterns. Similar to an international Quran learning institute site. Includes a New Student Admission form, a Parent Feedback form, and a private admin area for staff.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f6f8f7;--surface:#ffffff;--ink:#12201e;--muted:#4b5f5b;--green:#0b4a42;--green2:#0e5a4f;--gold:#80600f;--line:#d7e0dd;--on-green:#f1f5f3;
---serif:'Amiri','Traditional Arabic',Georgia,serif;--sans:'Figtree',system-ui,-apple-system,'Segoe UI',sans-serif;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--sans)}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--green);z-index:30}
-a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--green);color:var(--on-green)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
-.brand{font:700 1.1rem/1.2 var(--serif);text-decoration:none;letter-spacing:.01em}
-nav{display:flex;gap:18px;font-size:.92rem;overflow-x:auto}
-nav a{text-decoration:none;opacity:.9;white-space:nowrap}
-nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline;text-underline-offset:4px}
-nav{min-width:0;padding:6px 0}
-.hero{background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath d='M40 6l8 14 15-6-6 15 14 8-14 8 6 15-15-6-8 14-8-14-15 6 6-15-14-8 14-8-6-15 15 6z' fill='none' stroke='%23d9b25a' stroke-opacity='.22' stroke-width='1'/%3E%3C/svg%3E");color:var(--on-green);padding:64px 0 72px;text-align:center}
-.bism{font:400 clamp(1.6rem,5vw,2.4rem)/1.6 var(--serif);color:#e3c577;margin:0 0 8px}
-.iqra{font:700 clamp(5rem,24vw,11rem)/1 var(--serif);margin:0;color:#fff}
-h1{font:700 clamp(1.9rem,6vw,3.2rem)/1.15 var(--serif);margin:8px auto 14px;max-width:18ch}
-.hero p.lead{max-width:56ch;margin:0 auto 26px;font-size:1.08rem;opacity:.92}
-.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-block;padding:13px 24px;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid #e3c577}
-.btn.gold{background:#e3c577;color:#10261f}
-.btn.ghost{color:#fff}
-.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;margin-top:34px;font-size:.95rem;opacity:.9}
-section{padding:60px 0}
-h2{font:700 clamp(1.6rem,4.5vw,2.3rem)/1.2 var(--serif);margin:0 0 10px;color:var(--green2)}
-.sub{color:var(--muted);max-width:60ch;margin:0 0 30px}
-.courses{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border:1px solid var(--line);background:var(--surface)}
-.course{padding:24px;border:1px solid var(--line);margin:-.5px}
-.course .ar{font:700 1.7rem/1.3 var(--serif);color:var(--gold);display:block}
-.course h3{margin:4px 0 6px;font-size:1.1rem}
-.course p{margin:0;color:var(--muted);font-size:.95rem}
-.alt{background:var(--surface);border-block:1px solid var(--line)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px;counter-reset:s;padding:0;list-style:none;margin:0}
-.steps li{counter-increment:s;padding-top:14px;border-top:3px solid var(--gold)}
-.steps li::before{content:"Step " counter(s);display:block;font-weight:700;color:var(--green2);margin-bottom:4px}
-.steps b{display:block;font-size:1.08rem;margin-bottom:4px}
-.steps span{color:var(--muted)}
-.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.mode{padding:26px;border:1px solid var(--line);background:var(--bg)}
-.mode h3{font:700 1.4rem/1.2 var(--serif);margin:0 0 10px;color:var(--green2)}
-.mode ul{margin:0;padding-left:1.1em;color:var(--muted)}
-.mode li{margin:4px 0}
-.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 30px}
-.why div{border-left:3px solid var(--gold);padding-left:14px}
-.why b{display:block;margin-bottom:2px}
-.why span{color:var(--muted);font-size:.95rem}
-.cta{background:var(--green);color:var(--on-green);text-align:center}
-.cta h2{color:#fff}
-.cta .sub{margin-inline:auto;color:#c7d6d2}
-footer{padding:26px 0;text-align:center;color:var(--muted);font-size:.9rem}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:10px;z-index:99}.skip:focus{left:8px}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-#admin{background:var(--surface);border-top:4px solid var(--gold)}
-#admin label{display:block;font-weight:700;margin:12px 0 0}
-#admin input,#admin select{display:block;width:100%;max-width:420px;min-height:46px;font:inherit;padding:8px 10px;border:2px solid var(--green2);background:var(--bg);color:var(--ink);border-radius:6px;margin-top:4px}
-.abtn{margin-top:16px;min-height:48px;padding:10px 20px;font:700 1rem var(--sans);background:var(--green2);color:#fff;border:0;border-radius:6px;cursor:pointer}
-#list{list-style:none;padding:0;margin:16px 0}
-.stu{border:2px solid var(--line);padding:14px 16px;margin:0 0 14px;border-radius:6px}
-.stu h4{margin:0 0 4px;font-size:1.15rem}.stu p{margin:4px 0}
-.hero{background-color:#fff;color:var(--ink);border-bottom:4px solid var(--gold)}.bism{color:var(--gold)}.iqra{color:var(--green2)}.btn{border-color:var(--gold)}.btn.ghost{color:var(--green2)}.btn:focus-visible{outline-color:var(--green2)}
-.pf label{display:block;font-weight:700;margin:12px 0 0}.pf input:not([type=checkbox]),.pf textarea,#admin textarea{display:block;width:100%;max-width:520px;font:inherit;padding:8px 10px;border:2px solid var(--green2);border-radius:6px;background:var(--bg);color:var(--ink);margin-top:4px}.pf fieldset{border:2px solid var(--line);border-radius:6px;margin-top:14px}.pf .chk{display:flex;gap:10px;align-items:center;font-weight:400;margin:6px 0}.pf .chk input{width:auto;min-height:0}.pf .msg{font-weight:700;color:var(--green2);min-height:1.6em}
-#adm-list,#fb-list{list-style:none;padding:0}
-.brand{font-size:.95rem;line-height:1.2;max-width:62%}.stu img{max-width:100%;max-height:260px;display:block;margin:8px 0}
-:root{--bg:#fff;--ink:#0d1b2e;--muted:#47566b;--green:#0b2a52;--green2:#0d6b4f;--line:#d5deea}
-h2,.brand{letter-spacing:.01em}.alt{background:#f3f7fc}.hero{border-bottom-color:#0d6b4f}h1{color:#0b2a52}.cta h2{color:#fff}
-#gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}#gal figure{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}#gal img{width:100%;height:180px;object-fit:cover;display:block}#gal figcaption{padding:10px 12px}
-</style>
-</head>
-<body>
-<a class="skip" href="#main">Skip to main content</a>
-<header><div class="wrap">
-<a class="brand" href="#top">Al-Aqsa Tajweed-ul-Quran Online and Offline Academy</a>
-<nav><a href="#courses">Courses</a><a href="#how">How it works</a><a href="#modes">Online &amp; Offline</a><a href="#why">Why us</a><a href="#admission">Admission</a><a href="#contact">Contact</a></nav>
-</div></header>
-
-<main id="main"><span id="top"></span>
-<div class="hero"><div class="wrap">
-<p class="bism" lang="ar" dir="rtl">بسم الله الرحمن الرحيم</p>
-<p class="iqra" lang="ar" dir="rtl">اقرأ</p>
-<h1>Learn the Quran with a teacher who listens</h1>
-<p class="lead">Al-Aqsa Tajweed-ul-Quran Online and Offline Academy teaches correct recitation, memorization and understanding, one-to-one and in small groups, for children and adults anywhere in the world.</p>
-<div class="btns"><a class="btn gold" href="#admission">Admission form</a><a class="btn ghost" href="https://wa.me/923191983192" target="_blank" rel="noopener">WhatsApp us</a></div>
-<div class="facts"><span>Live classes on Zoom</span><span>In-person classes</span><span>Boys, girls and adults</span><span>Flexible timings for every time zone</span></div>
-</div></div>
-
-<section id="courses"><div class="wrap">
-<h2>Our courses</h2>
-<p class="sub">Start at your level. Every student begins with a short assessment so the teacher can place them correctly.</p>
-<div class="courses">
-<div class="course"><span class="ar" lang="ar">القاعدة</span><h3>Noorani Qaida</h3><p>Arabic letters, sounds and basic rules. The first step for beginners and young children.</p></div>
-<div class="course"><span class="ar" lang="ar">ناظرة</span><h3>Nazra (Reading)</h3><p>Read the Quran fluently and with confidence, with the teacher correcting every mistake.</p></div>
-<div class="course"><span class="ar" lang="ar">تجويد</span><h3>Tajweed</h3><p>Pronounce every letter from its proper place and apply the rules of recitation.</p></div>
-<div class="course"><span class="ar" lang="ar">حفظ</span><h3>Hifz (Memorization)</h3><p>A steady plan for memorizing and revising, with daily review and monthly progress checks.</p></div>
-<div class="course"><span class="ar" lang="ar">تفسير</span><h3>Translation &amp; Tafseer</h3><p>Understand the meaning of what you recite, in simple language.</p></div>
-<div class="course"><span class="ar" lang="ar">دعاء</span><h3>Masnoon Duas &amp; Islamic Basics</h3><p>Daily duas, salah, and the basics of faith and good manners for children.</p></div>
-<div class="course"><span class="ar" lang="ar">السيرة</span><h3>Seerah of the Prophet ﷺ</h3><p>The life and character of the Prophet ﷺ, taught through clear and memorable lessons.</p></div>
-<div class="course"><span class="ar" lang="ar">التعليم</span><h3>Academic Tuition Support</h3><p>School subject support for Classes 1 to 10.</p></div>
-</div></div></section>
-
-<section id="how" class="alt"><div class="wrap">
-<h2>How it works</h2>
-<p class="sub">Joining takes a few minutes.</p>
-<ol class="steps">
-<li><b>Book a free trial</b><span>Tell us the student's age, level and your time zone.</span></li>
-<li><b>Meet your teacher</b><span>A short assessment shows where to start and which course fits.</span></li>
-<li><b>Learn on a fixed schedule</b><span>Classes run at the same time each week, with regular progress updates.</span></li>
-</ol>
-</div></section>
-
-<section id="modes"><div class="wrap">
-<h2>Online and offline classes</h2>
-<p class="sub">Choose what suits your family. You can also start online and move to in-person later.</p>
-<div class="modes">
-<div class="mode"><h3>Online</h3><ul><li>Live video classes from home</li><li>One-to-one or small group</li><li>Students from any country</li><li>Timings that match your time zone</li></ul></div>
-<div class="mode"><h3>Offline</h3><ul><li>In-person classes at the academy</li><li>Small batches for children and adults</li><li>Separate batches for boys and girls</li><li>Direct guidance from the teacher</li></ul></div>
-</div></div></section>
-
-<section id="why" class="alt"><div class="wrap">
-<h2>Why families choose us</h2>
-<p class="sub">&nbsp;</p>
-<div class="why">
-<div><b>Correct recitation first</b><span>Tajweed is taught from the very first lesson.</span></div>
-<div><b>Patient, qualified teachers</b><span>Gentle with children, respectful with adults.</span></div>
-<div><b>Clear progress</b><span>Parents and students see what was learned and what comes next.</span></div>
-<div><b>Safe and respectful</b><span>A calm learning space where every student feels comfortable.</span></div>
-</div></div></section>
+\<\!DOCTYPE html\>   
+\<html lang="en"\>   
+\<head\>   
+\<meta charset="UTF-8" /\>   
+\<meta name="viewport" content="width=device-width, initial-scale=1.0" /\>   
+\<title\>Al-Aqsa Tajweed-ul-Quran Academy — Portal v6\</title\>   
+\<\!-- Supabase JS v2 CDN --\>   
+\<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"\>\</script\>   
+\<style\>   
+:root {   
+\--navy: \#0c3559;   
+\--green: \#0a6c48;   
+\--gold: \#cca863;   
+\--gold-dark: \#b38e46;   
+\--bg: \#f0f2f5;   
+\--card: \#ffffff;   
+\--text: \#1f2937;   
+\--muted: \#6b7280;   
+\--border: \#e5e7eb;   
+}   
+\* { box-sizing: border-box; margin: 0; padding: 0; }   
+.sr-only {   
+position: absolute;   
+width: 1px;   
+height: 1px;   
+padding: 0;   
+margin: -1px;   
+overflow: hidden;   
+clip: rect(0, 0, 0, 0);   
+white-space: nowrap;   
+border: 0;   
+}   
+.skip-link {   
+position: absolute;   
+top: -40px;   
+left: 0;   
+background: var(--gold);   
+color: var(--navy);   
+padding: 0.5rem 1rem;   
+z-index: 1000;   
+font-weight: 700;   
+text-decoration: none;   
+}   
+.skip-link:focus { top: 0; }   
+body {   
+font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;   
+background: var(--bg);   
+color: var(--text);   
+line-height: 1.5;   
+transition: background-color 0.4s ease;   
+}   
+header {   
+background: var(--navy);   
+color: \#fff;   
+padding: 1rem 1.25rem;   
+display: flex;   
+flex-wrap: wrap;   
+align-items: center;   
+justify-content: space-between;   
+gap: 0.75rem;   
+transition: background-color 0.4s ease;   
+}   
+header h1 { font-size: 1.15rem; font-weight: 700; }   
+header p { font-size: 0.8rem; color: \#dbeafe; }   
+.theme-badge {   
+display: inline-block;   
+margin-top: 0.25rem;   
+background: rgba(255,255,255,0.18);   
+color: \#fff;   
+font-size: 0.72rem;   
+padding: 0.15rem 0.55rem;   
+border-radius: 999px;   
+font-weight: 600;   
+}   
+nav { display: flex; gap: 0.5rem; flex-wrap: wrap; }   
+nav button {   
+background: transparent;   
+color: \#fff;   
+border: 1px solid rgba(255,255,255,0.35);   
+padding: 0.45rem 0.85rem;   
+border-radius: 6px;   
+cursor: pointer;   
+font-size: 0.84rem;   
+font-weight: 600;   
+transition: all 0.15s;   
+}   
+nav button.active, nav button:hover {   
+background: var(--gold);   
+color: var(--navy);   
+border-color: var(--gold);   
+}   
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {   
+outline: 3px solid var(--gold);   
+outline-offset: 2px;   
+}   
+.container { max-width: 1020px; margin: 1.25rem auto; padding: 0 1rem; }   
+.banner {   
+background: \#fef3c7;   
+border: 1px solid \#f59e0b;   
+color: \#92400e;   
+padding: 0.75rem 1rem;   
+border-radius: 8px;   
+font-size: 0.85rem;   
+margin-bottom: 1rem;   
+display: none;   
+}   
+.card {   
+background: var(--card);   
+border: 1px solid var(--border);   
+border-radius: 10px;   
+padding: 1.25rem;   
+box-shadow: 0 1px 3px rgba(0,0,0,0.05);   
+margin-bottom: 1rem;   
+}   
+.card h2 { font-size: 1.15rem; color: var(--navy); margin-bottom: 0.25rem; }   
+.subtitle { font-size: 0.85rem; color: var(--muted); margin-bottom: 1rem; }   
+.section { display: none; }   
+.section.active { display: block; }   
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.85rem; }   
+.field { display: flex; flex-direction: column; gap: 0.3rem; margin-bottom: 0.85rem; }   
+label { font-size: 0.82rem; font-weight: 600; color: var(--navy); }   
+.label-private {   
+display: inline-block;   
+margin-left: 0.35rem;   
+background: \#fee2e2;   
+color: \#991b1b;   
+font-size: 0.68rem;   
+padding: 0.08rem 0.4rem;   
+border-radius: 999px;   
+font-weight: 700;   
+}   
+.label-public {   
+display: inline-block;   
+margin-left: 0.35rem;   
+background: \#dcfce7;   
+color: \#166534;   
+font-size: 0.68rem;   
+padding: 0.08rem 0.4rem;   
+border-radius: 999px;   
+font-weight: 700;   
+}   
+input, select, textarea {   
+padding: 0.6rem 0.75rem;   
+border: 1px solid var(--border);   
+border-radius: 6px;   
+font-size: 0.9rem;   
+width: 100%;   
+}   
+input:focus, select:focus, textarea:focus {   
+outline: none;   
+border-color: var(--green);   
+box-shadow: 0 0 0 2px rgba(10,108,72,0.12);   
+}   
+.notice-card {   
+border: 1px solid var(--border);   
+border-left: 5px solid var(--gold);   
+background: \#fffdf7;   
+border-radius: 8px;   
+padding: 0.9rem 1rem;   
+margin-bottom: 0.75rem;   
+}   
+.notice-card.hidden-notice { border-left-color: \#9ca3af; background: \#f9fafb; opacity: 0.85; }   
+.notice-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem; }   
+.notice-title { font-size: 1rem; font-weight: 700; color: var(--navy); }   
+.notice-date { font-size: 0.76rem; color: var(--muted); }   
+.notice-body { font-size: 0.9rem; white-space: pre-wrap; color: var(--text); }   
+.pill-public { background: \#dcfce7; color: \#166534; padding: 0.15rem 0.5rem; border-radius: 999px; font-size: 0.72rem; font-weight: 700; }   
+.pill-private { background: \#e5e7eb; color: \#374151; padding: 0.15rem 0.5rem; border-radius: 999px; font-size: 0.72rem; font-weight: 700; }   
+.toggle-row { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.85rem; }   
+.toggle-row input\[type="checkbox"\] { width: auto; }   
+.payment-box { border: 1px solid var(--border); border-left: 4px solid var(--gold); background: \#f9fafb; border-radius: 8px; padding: 0.9rem 1rem; margin-bottom: 0.85rem; }   
+.payment-box h3 { font-size: 0.92rem; color: var(--navy); margin-bottom: 0.5rem; }   
+.payment-details { background: \#ffffff; border: 1px dashed var(--gold-dark); border-radius: 6px; padding: 0.65rem 0.8rem; font-size: 0.83rem; color: var(--text); margin-bottom: 0.75rem; }   
+.payment-details code { background: \#f3f4f6; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.8rem; word-break: break-all; }   
+.privacy-note { background: \#ecfdf5; border: 1px solid \#a7f3d0; color: \#065f46; border-radius: 8px; padding: 0.7rem 0.9rem; font-size: 0.83rem; margin-bottom: 1rem; }   
+.btn-primary { background: var(--gold); color: var(--navy); border: none; padding: 0.65rem 1.25rem; border-radius: 6px; font-weight: 700; font-size: 0.9rem; cursor: pointer; }   
+.btn-primary:hover { background: var(--gold-dark); }   
+.btn-green { background: var(--green); color: \#fff; border: none; padding: 0.55rem 1rem; border-radius: 6px; font-weight: 600; font-size: 0.85rem; cursor: pointer; }   
+.btn-sm { background: \#e5e7eb; color: var(--navy); border: none; padding: 0.3rem 0.6rem; border-radius: 5px; font-size: 0.76rem; font-weight: 600; cursor: pointer; }   
+.btn-danger { background: \#fee2e2; color: \#b91c1c; border: 1px solid \#fecaca; padding: 0.25rem 0.55rem; border-radius: 4px; font-size: 0.76rem; cursor: pointer; }   
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.85rem; margin-bottom: 1rem; }   
+.stat-box { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--green); border-radius: 8px; padding: 0.9rem 1rem; }   
+.stat-box.gold { border-left-color: var(--gold); }   
+.stat-box .label { font-size: 0.78rem; color: var(--muted); }   
+.stat-box .value { font-size: 1.5rem; font-weight: 700; color: var(--navy); margin-top: 0.2rem; }   
+.table-wrap { overflow-x: auto; }   
+table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }   
+th, td { padding: 0.65rem 0.6rem; text-align: left; border-bottom: 1px solid var(--border); }   
+th { background: \#f3f4f6; color: var(--navy); font-weight: 600; }   
+.status-msg { margin-top: 0.75rem; font-size: 0.85rem; font-weight: 600; }   
+.status-msg.ok { color: var(--green); }   
+.status-msg.err { color: \#b91c1c; }   
+.toolbar { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: space-between; margin-bottom: 0.85rem; }   
+.profile-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1rem; }   
+.fb-profile { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }   
+.fb-cover { height: 82px; background: linear-gradient(135deg, var(--navy) 0%, var(--green) 100%); position: relative; }   
+.fb-roll-pill { position: absolute; top: 10px; right: 10px; background: var(--gold); color: var(--navy); font-weight: 800; font-size: 0.78rem; padding: 0.2rem 0.6rem; border-radius: 999px; }   
+.fb-avatar-wrap { display: flex; align-items: flex-end; gap: 0.75rem; padding: 0 1rem; margin-top: -34px; position: relative; }   
+.fb-avatar { width: 68px; height: 68px; border-radius: 50%; background: var(--gold); color: var(--navy); border: 4px solid \#fff; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.35rem; flex-shrink: 0; box-shadow: 0 2px 4px rgba(0,0,0,0.12); }   
+.fb-body { padding: 0.75rem 1rem 1rem; }   
+.fb-name { font-size: 1.1rem; font-weight: 700; color: var(--navy); }   
+.fb-father { font-size: 0.85rem; color: var(--muted); margin-top: 0.1rem; }   
+.fb-course { display: inline-block; margin-top: 0.35rem; background: \#eff6ff; color: \#1e40af; font-size: 0.78rem; font-weight: 600; padding: 0.2rem 0.55rem; border-radius: 999px; }   
+.fb-meta { margin-top: 0.7rem; font-size: 0.84rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 0.65rem; }   
+.fb-meta strong { color: var(--text); }   
+.att-summary { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.35rem; margin-top: 0.65rem; text-align: center; }   
+.att-pill { background: \#f9fafb; border: 1px solid var(--border); border-radius: 8px; padding: 0.35rem 0.15rem; font-size: 0.68rem; }   
+.att-pill .n { font-size: 0.92rem; font-weight: 700; display: block; color: var(--navy); }   
+.att-pill.p-present { background: \#dcfce7; border-color: \#86efac; color: \#166534; }   
+.att-pill.p-absent { background: \#fee2e2; border-color: \#fca5a5; color: \#991b1b; }   
+.att-pill.p-holiday { background: \#fef3c7; border-color: \#fcd34d; color: \#92400e; }   
+.att-pill.p-leave { background: \#e0e7ff; border-color: \#a5b4fc; color: \#3730a3; }   
+.att-pill.p-late { background: \#ffedd5; border-color: \#fdba74; color: \#9a3412; }   
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; font-size: 0.72rem; font-weight: 700; }   
+.badge-Present { background: \#dcfce7; color: \#166534; border: 1px solid \#86efac; }   
+.badge-Absent { background: \#fee2e2; color: \#991b1b; border: 1px solid \#fca5a5; }   
+.badge-Holiday { background: \#fef3c7; color: \#92400e; border: 1px solid \#fcd34d; }   
+.badge-Leave, .badge-Excused { background: \#e0e7ff; color: \#3730a3; border: 1px solid \#a5b4fc; }   
+.badge-Late { background: \#ffedd5; color: \#9a3412; border: 1px solid \#fdba74; }   
+.att-legend { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-bottom: 0.85rem; padding: 0.65rem 0.8rem; background: \#f9fafb; border: 1px solid var(--border); border-radius: 8px; font-size: 0.78rem; }   
+.att-btn-group { display: flex; flex-wrap: wrap; gap: 0.35rem; }   
+.att-btn { padding: 0.3rem 0.55rem; border-radius: 6px; font-size: 0.75rem; font-weight: 700; border: 1px solid var(--border); background: \#fff; color: var(--muted); cursor: pointer; transition: all 0.12s ease; }   
+.att-btn:hover { opacity: 0.9; transform: translateY(-1px); }   
+.att-btn.active-Present { background: \#16a34a; color: \#fff; border-color: \#15803d; }   
+.att-btn.active-Absent { background: \#dc2626; color: \#fff; border-color: \#b91c1c; }   
+.att-btn.active-Holiday { background: \#d97706; color: \#fff; border-color: \#b45309; }   
+.att-btn.active-Leave { background: \#4f46e5; color: \#fff; border-color: \#4338ca; }   
+.att-btn.active-Late { background: \#ea580c; color: \#fff; border-color: \#c2410c; }   
+.role-lock-box { background: \#f8fafc; border: 1px solid var(--border); border-left: 4px solid var(--navy); border-radius: 8px; padding: 0.85rem 1rem; margin-bottom: 1rem; display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center; justify-content: space-between; }   
+.role-pill { display: inline-block; padding: 0.2rem 0.6rem; border-radius: 999px; font-size: 0.75rem; font-weight: 700; background: \#dbeafe; color: \#1e40af; }   
+.fb-item { border: 1px solid var(--border); border-left: 4px solid var(--gold); border-radius: 8px; padding: 0.85rem 1rem; margin-bottom: 0.75rem; background: \#fafafa; }   
+.fb-item-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.4rem; font-size: 0.82rem; }   
+.fb-tag { background: \#e0f2fe; color: \#075985; padding: 0.15rem 0.5rem; border-radius: 999px; font-size: 0.74rem; font-weight: 600; }   
+.theme-swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 0.5rem; margin-top: 0.75rem; }   
+.swatch { border: 1px solid var(--border); border-radius: 8px; padding: 0.5rem; font-size: 0.76rem; background: \#fff; text-align: center; }   
+.swatch.today { border: 2px solid var(--navy); font-weight: 700; }   
+.swatch-bar { height: 14px; border-radius: 4px; margin-bottom: 0.35rem; }   
+  
+.star-picker { display: inline-flex; gap: 0.35rem; align-items: center; margin: 0.25rem 0 0.5rem; }  
+.star-btn { background: none; border: none; font-size: 1.75rem; line-height: 1; color: \#cbd5e1; cursor: pointer; padding: 0.1rem; transition: color 0.15s, transform 0.1s; }  
+.star-btn:hover, .star-btn:focus-visible { transform: scale(1.12); outline: 2px solid var(--gold, \#cca863); border-radius: 4px; }  
+.star-btn.active { color: \#f59e0b; }  
+.star-display { color: \#f59e0b; font-size: 1.05rem; letter-spacing: 0.05em; }  
+.review-summary { display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem 1rem; border-radius: 8px; background: \#fefce8; border: 1px solid \#fde68a; margin-bottom: 1rem; flex-wrap: wrap; }  
+.review-summary .avg-num { font-size: 1.6rem; font-weight: 700; color: var(--navy, \#0c3559); }  
+.review-card { border: 1px solid \#e2e8f0; border-radius: 8px; padding: 0.85rem 1rem; margin-bottom: 0.75rem; background: \#fff; }  
+.review-card-head { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.35rem; }  
+  
+\</style\>   
+\</head\>   
+\<body\>   
+\<a href="\#mainContent" class="skip-link"\>Skip to main content\</a\>   
+\<header role="banner"\>   
+\<div\>   
+\<h1\>Al-Aqsa Tajweed-ul-Quran Academy\</h1\>   
+\<p\>Student Public ID, Admission, Live Co-Admin Attendance, Notice Board \&amp; Admin Portal\</p\>   
+\<span class="theme-badge" id="themeBadge" role="status" aria-live="polite"\>Daily Theme\</span\>   
+\</div\>   
+\<nav role="tablist" aria-label="Main Portal Navigation"\>   
+\<button type="button" id="tab-studentid" role="tab" aria-selected="true" aria-controls="studentid" aria-label="Student ID Form" class="active" onclick="showTab('studentid', this)"\>Student ID Form\</button\>   
+\<button type="button" id="tab-admission" role="tab" aria-selected="false" aria-controls="admission" aria-label="Admission Form" onclick="showTab('admission', this)"\>Admission Form\</button\>   
+\<button type="button" id="tab-profiles" role="tab" aria-selected="false" aria-controls="profiles" aria-label="Public Profiles" onclick="showTab('profiles', this)"\>Public Profiles\</button\>   
+\<button type="button" id="tab-attendance" role="tab" aria-selected="false" aria-controls="attendance" aria-label="Live Attendance" onclick="showTab('attendance', this)"\>Live Attendance\</button\>   
+\<button type="button" id="tab-notices" role="tab" aria-selected="false" aria-controls="notices" aria-label="Notice Board" onclick="showTab('notices', this)"\>Notice Board\</button\>   
+\<button type="button" id="tab-feedback" role="tab" aria-selected="false" aria-controls="feedback" aria-label="Suggestion Box" onclick="showTab('feedback', this)"\>Suggestion Box\</button\>   
+\<button type="button" id="tab-reviews" role="tab" aria-selected="false" aria-controls="reviews" aria-label="Public Reviews" onclick="showTab('reviews', this)"\>Reviews\</button\>  
+\<button type="button" id="tab-admin" role="tab" aria-selected="false" aria-controls="admin" aria-label="Admin Dashboard" onclick="showTab('admin', this)"\>Admin Dashboard\</button\>   
+\</nav\>   
+\</header\>   
+  
+\<main id="mainContent" class="container" role="main"\>   
+\<div id="configBanner" class="banner" role="alert" aria-live="polite"\>   
+\<strong\>Setup required:\</strong\> Replace \<code\>YOUR\_SUPABASE\_URL\</code\> and \<code\>YOUR\_SUPABASE\_ANON\_KEY\</code\> inside the \<code\>\&lt;script\&gt;\</code\> tag with your Supabase credentials to enable live database storage. Currently running in local demo mode.   
+\</div\>   
+  
+\<\!-- ACADEMY STUDENT PUBLIC ID REGISTRATION FORM --\>   
+\<section id="studentid" class="section active" role="tabpanel" aria-labelledby="tab-studentid"\>   
+\<div class="card"\>   
+\<h2 id="studentid-heading"\>Academy Student Public ID Registration\</h2\>   
+\<p class="subtitle"\>Students can register to receive their sequential Academy Student ID (Roll \#001, \#002...).\</p\>   
+\<div class="privacy-note" role="note" aria-label="Privacy Policy"\>   
+\<strong\>Privacy Policy:\</strong\> Your \<strong\>Student Name\</strong\>, \<strong\>Father Name\</strong\>, and \<strong\>Course\</strong\> will be displayed on your Public Student ID profile. Your \<strong\>Gender\</strong\>, \<strong\>Phone Number\</strong\>, and \<strong\>Fee\</strong\> remain strictly \<strong\>private\</strong\> (visible only to Admin).   
+\</div\>   
+\<form id="studentIdForm" aria-labelledby="studentid-heading"\>   
+\<div class="grid-2"\>   
+\<div class="field"\>   
+\<label for="id\_full\_name"\>Student Name \* \<span class="label-public"\>Public\</span\>\</label\>   
+\<input id="id\_full\_name" name="id\_full\_name" type="text" required aria-required="true" placeholder="e.g. Muhammad Ali" /\>   
+\</div\>   
+\<div class="field"\>   
+\<label for="id\_father\_name"\>Father Name \* \<span class="label-public"\>Public\</span\>\</label\>   
+\<input id="id\_father\_name" name="id\_father\_name" type="text" required aria-required="true" placeholder="e.g. Ahmed Khan" /\>   
+\</div\>   
+\<div class="field"\>   
+\<label for="id\_course"\>Course \* \<span class="label-public"\>Public\</span\>\</label\>   
+\<select id="id\_course" name="id\_course" required aria-required="true"\>   
+\<option value="Noorani Qaida"\>Noorani Qaida\</option\>   
+\<option value="Nazra Quran with Tajweed"\>Nazra Quran with Tajweed\</option\>   
+\<option value="Hifz-ul-Quran"\>Hifz-ul-Quran\</option\>   
+\<option value="Tajweed Mastery"\>Tajweed Mastery\</option\>   
+\<option value="Islamic Studies"\>Islamic Studies\</option\>   
+\<option value="School Tuition"\>School Tuition\</option\>   
+\</select\>   
+\</div\>   
+\<div class="field"\>   
+\<label for="id\_gender"\>Gender \* \<span class="label-private"\>Private\</span\>\</label\>   
+\<select id="id\_gender" name="id\_gender" required aria-required="true"\>   
+\<option value=""\>Select Gender\</option\>   
+\<option value="Male"\>Male\</option\>   
+\<option value="Female"\>Female\</option\>   
+\</select\>   
+\</div\>   
+\<div class="field"\>   
+\<label for="id\_phone"\>Phone / WhatsApp \* \<span class="label-private"\>Private\</span\>\</label\>   
+\<input id="id\_phone" name="id\_phone" type="tel" required aria-required="true" placeholder="+92 300 0000000" /\>   
+\</div\>   
+\<div class="field"\>   
+\<label for="id\_fee"\>Monthly Fee \* \<span class="label-private"\>Private\</span\>\</label\>   
+\<input id="id\_fee" name="id\_fee" type="text" required aria-required="true" placeholder="e.g. PKR 3,000 or $30" /\>   
+\</div\>   
+\</div\>   
+\<button type="submit" class="btn-primary" aria-label="Create Student Public ID"\>Create Student Public ID\</button\>   
+\<div id="studentIdStatus" class="status-msg" role="status" aria-live="polite"\>\</div\>   
+\</form\>   
+\</div\>   
+\</section\>   
+  
+\<\!-- PUBLIC NOTICE BOARD --\>   
+\<section id="notices" class="section" role="tabpanel" aria-labelledby="tab-notices"\>   
+\<div class="card"\>   
+\<h2 id="notices-heading"\>Public Notice Board\</h2\>   
+\<p class="subtitle"\>Official announcements published by the Academy Admin.\</p\>   
+\<div id="publicNoticeList" role="region" aria-label="Public Notices List" aria-live="polite"\>\</div\>   
+\</div\>   
+\</section\>   
+  
+\<\!-- ADMISSION FORM --\>   
+\<section id="admission" class="section" role="tabpanel" aria-labelledby="tab-admission"\>   
+\<div id="topNoticePreview" role="region" aria-label="Latest Notice Preview"\>\</div\>   
+\<div class="card"\>   
+\<h2 id="admission-heading"\>Student Admission Form\</h2\>   
+\<p class="subtitle"\>Register a new student for online (Zoom) or in-person Quran classes. A sequential Roll Number starting from 001 is assigned automatically.\</p\>   
+\<form id="admissionForm" aria-labelledby="admission-heading"\>   
+\<div class="grid-2"\>   
+\<div class="field"\>\<label for="full\_name"\>Student Full Name \*\</label\>\<input id="full\_name" name="full\_name" type="text" required aria-required="true" placeholder="e.g. Muhammad Ali" /\>\</div\>   
+\<div class="field"\>\<label for="guardian\_name"\>Father / Guardian Name\</label\>\<input id="guardian\_name" name="guardian\_name" type="text" placeholder="e.g. Ahmed Khan" /\>\</div\>   
+\<div class="field"\>\<label for="age"\>Age\</label\>\<input id="age" name="age" type="number" min="3" max="99" placeholder="e.g. 10" /\>\</div\>   
+\<div class="field"\>   
+\<label for="gender"\>Gender \* \<span class="label-private"\>Private\</span\>\</label\>   
+\<select id="gender" name="gender" required aria-required="true"\>   
+\<option value=""\>Select Gender\</option\>   
+\<option value="Male"\>Male\</option\>   
+\<option value="Female"\>Female\</option\>   
+\</select\>   
+\</div\>   
+\<div class="field"\>\<label for="phone"\>Phone / WhatsApp \* \<span class="label-private"\>Private\</span\>\</label\>\<input id="phone" name="phone" type="tel" required aria-required="true" placeholder="+92 300 0000000" /\>\</div\>   
+\<div class="field"\>\<label for="monthly\_fee"\>Monthly Fee \<span class="label-private"\>Private\</span\>\</label\>\<input id="monthly\_fee" name="monthly\_fee" type="text" placeholder="e.g. PKR 3,000 or $30" /\>\</div\>   
+\<div class="field"\>\<label for="email"\>Email Address\</label\>\<input id="email" name="email" type="email" placeholder="student@example.com" /\>\</div\>   
+\<div class="field"\>   
+\<label for="course"\>Course / Class \*\</label\>   
+\<select id="course" name="course" required aria-required="true"\>   
+\<option value="Noorani Qaida"\>Noorani Qaida\</option\>   
+\<option value="Nazra Quran with Tajweed"\>Nazra Quran with Tajweed\</option\>   
+\<option value="Hifz-ul-Quran"\>Hifz-ul-Quran\</option\>   
+\<option value="Tajweed Mastery"\>Tajweed Mastery\</option\>   
+\<option value="Islamic Studies"\>Islamic Studies\</option\>   
+\<option value="School Tuition"\>School Tuition\</option\>   
+\</select\>   
+\</div\>   
+\<div class="field"\>   
+\<label for="mode"\>Class Mode \*\</label\>   
+\<select id="mode" name="mode" required aria-required="true"\>   
+\<option value="Online (Zoom)"\>Online (Zoom)\</option\>   
+\<option value="In-Person"\>In-Person\</option\>   
+\</select\>   
+\</div\>   
+\<div class="field"\>\<label for="preferred\_time"\>Preferred Time Slot\</label\>\<input id="preferred\_time" name="preferred\_time" type="text" placeholder="e.g. 5:00 PM PKT (Mon-Fri)" /\>\</div\>   
+\</div\>   
+  
+\<div class="payment-box" role="region" aria-labelledby="payment-heading"\>   
+\<h3 id="payment-heading"\>Fee Payment Method\</h3\>   
+\<div class="grid-2"\>   
+\<div class="field"\>   
+\<label for="payment\_method"\>Payment Method \*\</label\>   
+\<select id="payment\_method" name="payment\_method" required aria-required="true" onchange="togglePaymentDetails()"\>   
+\<option value="JazzCash"\>JazzCash (Mobile Wallet)\</option\>   
+\<option value="Cryptocurrency"\>Cryptocurrency (USDT / BTC / ETH)\</option\>   
+\</select\>   
+\</div\>   
+\<div class="field" id="cryptoNetworkWrap" style="display:none;"\>   
+\<label for="crypto\_network"\>Cryptocurrency / Network \*\</label\>   
+\<select id="crypto\_network" name="crypto\_network" onchange="updateCryptoAddress()"\>   
+\<option value="USDT (TRC20)"\>USDT (TRC20)\</option\>   
+\<option value="USDT (BEP20)"\>USDT (BEP20)\</option\>   
+\<option value="USDT (ERC20)"\>USDT (ERC20)\</option\>   
+\<option value="BTC (Bitcoin)"\>BTC (Bitcoin)\</option\>   
+\<option value="ETH (Ethereum)"\>ETH (Ethereum)\</option\>   
+\</select\>   
+\</div\>   
+\</div\>   
+\<div id="jazzcashDetails" class="payment-details"\>   
+\<strong\>JazzCash Account:\</strong\> \<code\>0300-XXXXXXX\</code\>\<br /\>   
+\<strong\>Account Title:\</strong\> Al-Aqsa Tajweed-ul-Quran Academy\<br /\>   
+\<span\>Send the admission/monthly fee via JazzCash and enter the Transaction ID (TID) below.\</span\>   
+\</div\>   
+\<div id="cryptoDetails" class="payment-details" style="display:none;"\>   
+\<strong\>Selected Network:\</strong\> \<span id="cryptoSelectedNetwork"\>USDT (TRC20)\</span\>\<br /\>   
+\<strong\>Wallet Address:\</strong\> \<code id="cryptoWalletAddress"\>YOUR\_USDT\_TRC20\_WALLET\_ADDRESS\</code\>\<br /\>   
+\<span\>Double-check the network before sending, then paste your Transaction Hash (TxID) below.\</span\>   
+\</div\>   
+\<div class="field" style="margin-bottom:0;"\>   
+\<label for="payment\_reference" id="paymentRefLabel"\>JazzCash Transaction ID (TID)\</label\>   
+\<input id="payment\_reference" name="payment\_reference" type="text" placeholder="e.g. 01234567890" /\>   
+\</div\>   
+\</div\>   
+  
+\<div class="field"\>\<label for="notes"\>Additional Notes\</label\>\<textarea id="notes" name="notes" rows="2" placeholder="Previous Quran reading level, goals, etc."\>\</textarea\>\</div\>   
+\<button type="submit" class="btn-primary" aria-label="Submit Admission Form"\>Submit Admission\</button\>   
+\<div id="admissionStatus" class="status-msg" role="status" aria-live="polite"\>\</div\>   
+\</form\>   
+\</div\>   
+\</section\>   
+  
+\<\!-- PUBLIC STUDENT PROFILES --\>   
+\<section id="profiles" class="section" role="tabpanel" aria-labelledby="tab-profiles"\>   
+\<div class="card"\>   
+\<div class="toolbar"\>   
+\<div\>   
+\<h2 id="profiles-heading"\>Public Student Profiles\</h2\>   
+\<p class="subtitle" style="margin-bottom:0;"\>Displays Student Name, Father Name, Roll Number, Course, and Live Attendance. Phone and Fee remain private.\</p\>   
+\</div\>   
+\<label for="profileSearch" class="sr-only"\>Search student profiles\</label\>   
+\<input id="profileSearch" type="search" aria-label="Search student profiles by name, father name, or roll number" placeholder="Search by name, father name, or roll \#..." style="max-width:290px;" oninput="renderPublicProfiles()" /\>   
+\</div\>   
+\<div id="profileGrid" class="profile-grid" role="region" aria-label="Public Student Profiles List" aria-live="polite"\>\</div\>   
+\</div\>   
+\</section\>   
+  
+\<\!-- CO-ADMIN LIVE ATTENDANCE MARKING --\>   
+\<section id="attendance" class="section" role="tabpanel" aria-labelledby="tab-attendance"\>   
+\<div class="card"\>   
+\<div class="toolbar"\>   
+\<div\>   
+\<h2 id="attendance-heading"\>Co-Admin Live Attendance\</h2\>   
+\<p class="subtitle" style="margin-bottom:0;"\>Color-coded live attendance marking for Admin \&amp; Co-Admin (Holiday, Absent, Leave, Present, Late).\</p\>   
+\</div\>   
+\<div style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap;"\>   
+\<label for="attDate" class="sr-only"\>Select attendance date\</label\>   
+\<input type="date" id="attDate" aria-label="Select attendance date" style="width:auto;" /\>   
+\<button type="button" class="btn-sm" id="btnMarkAllHoliday" aria-label="Mark all students as Holiday" style="display:none;background:\#fef3c7;color:\#92400e;border:1px solid \#fcd34d;" onclick="markAllAs('Holiday')"\>Mark All Holiday\</button\>   
+\<button type="button" class="btn-green" id="btnSaveAllAtt" aria-label="Save all attendance records" style="display:none;" onclick="saveAttendance()"\>Save All\</button\>   
+\</div\>   
+\</div\>   
+\<div class="role-lock-box" id="attLockBox" role="region" aria-label="Attendance Access Control"\>   
+\<div\>   
+\<strong\>Co-Admin / Admin Access:\</strong\>   
+\<span id="attRoleBadge" class="role-pill" role="status" aria-live="polite" style="background:\#e5e7eb;color:\#374151;"\>Locked (View Only)\</span\>   
+\<div style="font-size:0.78rem;color:var(--muted);margin-top:0.2rem;"\>Enter PIN \<code\>13579\</code\> (Co-Admin) or \<code\>786\</code\> (Admin) to mark live attendance.\</div\>   
+\</div\>   
+\<div style="display:flex;gap:0.45rem;align-items:center;" id="attPinControls"\>   
+\<label for="attPinInput" class="sr-only"\>Co-Admin or Admin PIN\</label\>   
+\<input type="password" id="attPinInput" aria-label="Enter Co-Admin or Admin PIN to unlock attendance" placeholder="Enter PIN" style="width:120px;padding:0.4rem 0.6rem;" /\>   
+\<button type="button" class="btn-primary" aria-label="Unlock live attendance marking" style="padding:0.45rem 0.9rem;font-size:0.82rem;" onclick="unlockAttendance()"\>Unlock\</button\>   
+\</div\>   
+\<button type="button" class="btn-sm" id="attLockBtn" aria-label="Lock live attendance marking" style="display:none;" onclick="lockAttendance()"\>Lock\</button\>   
+\</div\>   
+\<div class="att-legend" role="region" aria-label="Attendance Status Colors Legend"\>   
+\<strong\>Status Colors:\</strong\>   
+\<span class="badge badge-Present"\>● Present\</span\>   
+\<span class="badge badge-Absent"\>● Absent\</span\>   
+\<span class="badge badge-Holiday"\>● Holiday\</span\>   
+\<span class="badge badge-Leave"\>● Leave\</span\>   
+\<span class="badge badge-Late"\>● Late\</span\>   
+\</div\>   
+\<div class="table-wrap" role="region" aria-label="Student Attendance Table"\>   
+\<table\>   
+\<caption class="sr-only"\>Live attendance status for enrolled students\</caption\>   
+\<thead\>   
+\<tr\>   
+\<th scope="col"\>Roll \#\</th\>   
+\<th scope="col"\>Student\</th\>   
+\<th scope="col"\>Course\</th\>   
+\<th scope="col"\>Mode\</th\>   
+\<th scope="col"\>Current Status\</th\>   
+\<th scope="col"\>Live Mark (Co-Admin / Admin)\</th\>   
+\</tr\>   
+\</thead\>   
+\<tbody id="attendanceBody"\>   
+\<tr\>\<td colspan="6" style="color:var(--muted);"\>Loading students...\</td\>\</tr\>   
+\</tbody\>   
+\</table\>   
+\</div\>   
+\<div id="attendanceStatus" class="status-msg" role="status" aria-live="polite"\>\</div\>   
+\</div\>   
+\</section\>   
+  
+\<\!-- PRIVATE SUGGESTION & FEEDBACK BOX --\>   
+\<section id="feedback" class="section" role="tabpanel" aria-labelledby="tab-feedback"\>   
+\<div class="card"\>   
+\<h2 id="feedback-heading"\>Complaint \&amp; Feedback Form\</h2\>   
+\<p class="subtitle"\>Share suggestions, questions, or feedback about classes and teaching.\</p\>   
+\<div class="privacy-note" role="note"\>\<strong\>Private \&amp; Confidential:\</strong\> Messages submitted here are visible \<strong\>exclusively on the Admin Dashboard\</strong\>.\</div\>   
+\<form id="feedbackForm" aria-labelledby="feedback-heading"\>   
+\<div class="grid-2"\>   
+\<div class="field"\>\<label for="fb\_name"\>Your Name (Optional)\</label\>\<input id="fb\_name" name="fb\_name" type="text" placeholder="Leave blank to stay anonymous" /\>\</div\>   
+\<div class="field"\>\<label for="fb\_roll"\>Student Roll \# (Optional)\</label\>\<input id="fb\_roll" name="fb\_roll" type="text" placeholder="e.g. 001" /\>\</div\>   
+\<div class="field"\>   
+\<label for="fb\_role"\>Submitted By \*\</label\>   
+\<select id="fb\_role" name="fb\_role" required aria-required="true"\>\<option value="Student"\>Student\</option\>\<option value="Parent / Guardian"\>Parent / Guardian\</option\>\<option value="Anonymous"\>Anonymous\</option\>\</select\>   
+\</div\>   
+\<div class="field"\>   
+\<label for="fb\_category"\>Category \*\</label\>   
+\<select id="fb\_category" name="fb\_category" required aria-required="true"\>   
+\<option value="General Suggestion"\>General Suggestion\</option\>   
+\<option value="Teaching Quality"\>Teaching Quality\</option\>   
+\<option value="Class Timing"\>Class Timing\</option\>   
+\<option value="Technical / Zoom"\>Technical / Zoom\</option\>   
+\<option value="Complaint / Concern"\>Complaint / Concern\</option\>   
+\</select\>   
+\</div\>   
+\</div\>   
+\<div class="field"\>\<label for="fb\_message"\>Suggestion / Feedback \*\</label\>\<textarea id="fb\_message" name="fb\_message" rows="4" required aria-required="true" placeholder="Write your private suggestion or feedback here..."\>\</textarea\>\</div\>   
+\<button type="submit" class="btn-primary" aria-label="Submit private suggestion or feedback"\>Submit Privately\</button\>   
+\<div id="feedbackStatus" class="status-msg" role="status" aria-live="polite"\>\</div\>   
+\</form\>   
+\</div\>   
+\</section\>   
+  
+\<\!-- PUBLIC STAR RATINGS & REVIEWS --\>  
+\<section id="reviews" class="section" role="tabpanel" aria-labelledby="tab-reviews"\>  
+\<h2 id="reviews-heading"\>Public Star Ratings \&amp; Reviews\</h2\>  
+\<p class="subtitle"\>Share your experience with Al Aqsa Tajweed ul Quran Online Academy. Reviews are visible publicly and routed to the Admin Dashboard for Main Admin moderation.\</p\>  
+  
+\<div class="card"\>  
+\<h3\>Submit a Review\</h3\>  
+\<form id="reviewForm" aria-labelledby="reviews-heading"\>  
+\<div class="field"\>  
+\<label\>Your Star Rating \*\</label\>  
+\<div class="star-picker" id="starPicker" role="radiogroup" aria-label="Select star rating from 1 to 5"\>  
+\<button type="button" class="star-btn active" data-value="1" aria-label="1 star"\>★\</button\>  
+\<button type="button" class="star-btn active" data-value="2" aria-label="2 stars"\>★\</button\>  
+\<button type="button" class="star-btn active" data-value="3" aria-label="3 stars"\>★\</button\>  
+\<button type="button" class="star-btn active" data-value="4" aria-label="4 stars"\>★\</button\>  
+\<button type="button" class="star-btn active" data-value="5" aria-label="5 stars"\>★\</button\>  
+\</div\>  
+\<input type="hidden" id="rev\_rating" name="rev\_rating" value="5" required /\>  
+\<div id="starLabel" style="font-size:0.82rem;color:var(--muted);"\>5 / 5 — Excellent\</div\>  
+\</div\>  
+\<div class="field"\>  
+\<label for="rev\_name"\>Your Name \*\</label\>  
+\<input id="rev\_name" name="rev\_name" type="text" required aria-required="true" placeholder="e.g. Muhammad Ali" /\>  
+\</div\>  
+\<div class="field"\>  
+\<label for="rev\_role"\>Role\</label\>  
+\<select id="rev\_role" name="rev\_role"\>  
+\<option value="Student"\>Student\</option\>  
+\<option value="Parent / Guardian"\>Parent / Guardian\</option\>  
+\<option value="Visitor"\>Visitor\</option\>  
+\</select\>  
+\</div\>  
+\<div class="field"\>  
+\<label for="rev\_comment"\>Your Review \*\</label\>  
+\<textarea id="rev\_comment" name="rev\_comment" rows="3" required aria-required="true" placeholder="Write your honest review about the classes and teachers..."\>\</textarea\>  
+\</div\>  
+\<button type="submit" class="btn-primary" aria-label="Submit public star rating and review"\>Submit Review\</button\>  
+\<div id="reviewStatus" class="status-msg" role="status" aria-live="polite"\>\</div\>  
+\</form\>  
+\</div\>  
+  
+\<div class="card"\>  
+\<h3\>Community Reviews\</h3\>  
+\<div class="review-summary" role="region" aria-label="Average Academy Rating"\>  
+\<span class="avg-num" id="reviewAvgDisplay"\>—\</span\>  
+\<div\>  
+\<div class="star-display" id="reviewAvgStars"\>☆☆☆☆☆\</div\>  
+\<div style="font-size:0.82rem;color:var(--muted);" id="reviewCountDisplay"\>0 reviews\</div\>  
+\</div\>  
+\</div\>  
+\<div id="publicReviewsList" role="region" aria-label="Public Reviews List"\>\</div\>  
+\</div\>  
+\</section\>  
+  
+\<\!-- ADMIN DASHBOARD --\>   
+\<section id="admin" class="section" role="tabpanel" aria-labelledby="tab-admin"\>   
+\<h2 class="sr-only"\>Admin Dashboard\</h2\>   
+\<div class="stats" role="region" aria-label="Academy Summary Statistics"\>   
+\<div class="stat-box"\>\<div class="label"\>Total Students\</div\>\<div class="value" id="statTotal"\>0\</div\>\</div\>   
+\<div class="stat-box"\>\<div class="label"\>Online (Zoom)\</div\>\<div class="value" id="statOnline"\>0\</div\>\</div\>   
+\<div class="stat-box"\>\<div class="label"\>In-Person\</div\>\<div class="value" id="statInPerson"\>0\</div\>\</div\>   
+\<div class="stat-box"\>\<div class="label"\>Today's Present Rate\</div\>\<div class="value" id="statPresentRate"\>—\</div\>\</div\>   
+\<div class="stat-box gold"\>\<div class="label"\>Published Notices\</div\>\<div class="value" id="statNotices"\>0\</div\>\</div\>   
+\<div class="stat-box gold"\>\<div class="label"\>Private Feedback\</div\>\<div class="value" id="statFeedback"\>0\</div\>\</div\>  
+\<div class="stat-box gold"\>\<div class="label"\>Public Reviews\</div\>\<div class="value" id="statReviews"\>0\</div\>\</div\>   
+\</div\>   
+  
+\<div class="card"\>   
+\<h3\>Post to Notice Board\</h3\>   
+\<p class="subtitle"\>Write a notice and toggle visibility ON to publish it immediately to the public Notice Board, or OFF to keep it hidden/draft.\</p\>   
+\<form id="noticeForm"\>   
+\<div class="field"\>\<label for="notice\_title"\>Notice Title \*\</label\>\<input id="notice\_title" name="notice\_title" type="text" required aria-required="true" placeholder="e.g. Holiday Announcement" /\>\</div\>   
+\<div class="field"\>\<label for="notice\_body"\>Notice Message \*\</label\>\<textarea id="notice\_body" name="notice\_body" rows="3" required aria-required="true" placeholder="Write your notice here..."\>\</textarea\>\</div\>   
+\<div class="toggle-row"\>   
+\<input type="checkbox" id="notice\_is\_public" name="notice\_is\_public" checked /\>   
+\<label for="notice\_is\_public" style="margin:0;"\>Public (ON = visible to everyone, OFF = hidden draft)\</label\>   
+\</div\>   
+\<button type="submit" class="btn-primary" aria-label="Publish notice to Notice Board"\>Publish Notice\</button\>   
+\<div id="noticeStatus" class="status-msg" role="status" aria-live="polite"\>\</div\>   
+\</form\>   
+\<div id="adminNoticeList" role="region" aria-label="Manage Notices List" style="margin-top:1.25rem;"\>\</div\>   
+\</div\>   
+  
+\<div class="card"\>   
+\<h3\>7-Day Automatic Theme Cycler\</h3\>   
+\<p class="subtitle"\>The portal automatically changes colors every day of the week based on the current day.\</p\>   
+\<div id="themeSwatches" class="theme-swatches" role="region" aria-label="Daily theme colors"\>\</div\>   
+\</div\>   
+  
+\<div class="card"\>   
+\<div class="toolbar"\>   
+\<div\>   
+\<h3\>Enrolled Students (Private Gender, Phone \&amp; Fee Visible Here Only)\</h3\>   
+\<p class="subtitle" style="margin-bottom:0;"\>Manage student records, private contact/fee details, and public profile visibility.\</p\>   
+\</div\>   
+\<label for="searchInput" class="sr-only"\>Search enrolled students\</label\>   
+\<input id="searchInput" type="search" aria-label="Search enrolled students by roll number, name, father name, course, or phone" placeholder="Search by roll \#, name, father, course, phone..." style="max-width:300px;" oninput="renderAdmin()" /\>   
+\</div\>   
+\<div class="table-wrap" role="region" aria-label="Enrolled Students Table"\>   
+\<table\>   
+\<caption class="sr-only"\>Enrolled students with private contact and fee details\</caption\>   
+\<thead\>   
+\<tr\>   
+\<th scope="col"\>Roll \#\</th\>   
+\<th scope="col"\>Name\</th\>   
+\<th scope="col"\>Father Name\</th\>   
+\<th scope="col"\>Course\</th\>   
+\<th scope="col"\>Gender (Private)\</th\>   
+\<th scope="col"\>Phone (Private)\</th\>   
+\<th scope="col"\>Fee (Private)\</th\>   
+\<th scope="col"\>Visibility\</th\>   
+\<th scope="col"\>Action\</th\>   
+\</tr\>   
+\</thead\>   
+\<tbody id="adminStudentsBody"\>\</tbody\>   
+\</table\>   
+\</div\>   
+\</div\>   
+  
+\<div class="card"\>   
+\<div class="toolbar"\>   
+\<div\>\<h3\>Private Suggestions \&amp; Feedback (Admin Only)\</h3\>\<p class="subtitle" style="margin-bottom:0;"\>Confidential submissions from students and parents.\</p\>\</div\>   
+\<label for="fbFilter" class="sr-only"\>Filter feedback by category\</label\>   
+\<select id="fbFilter" aria-label="Filter private feedback by category" style="max-width:200px;" onchange="renderAdminFeedback()"\>   
+\<option value=""\>All Categories\</option\>   
+\<option value="General Suggestion"\>General Suggestion\</option\>   
+\<option value="Teaching Quality"\>Teaching Quality\</option\>   
+\<option value="Class Timing"\>Class Timing\</option\>   
+\<option value="Technical / Zoom"\>Technical / Zoom\</option\>   
+\<option value="Complaint / Concern"\>Complaint / Concern\</option\>   
+\</select\>   
+\</div\>   
+\<div id="adminFeedbackList" role="region" aria-label="Private Feedback List"\>\</div\>  
+\</div\>  
+\<div class="card"\>  
+\<div class="toolbar"\>  
+\<div\>\<h3\>Public Star Ratings \&amp; Reviews (Admin Dashboard)\</h3\>\<p class="subtitle" style="margin-bottom:0;"\>All public reviews are routed here. Only the \<strong\>Main Admin\</strong\> (PIN \<code\>786\</code\>) can delete reviews.\</p\>\</div\>  
+\<label for="revFilter" class="sr-only"\>Filter reviews by star rating\</label\>  
+\<select id="revFilter" aria-label="Filter reviews by star rating" style="max-width:180px;" onchange="renderAdminReviews()"\>  
+\<option value=""\>All Ratings\</option\>  
+\<option value="5"\>5 Stars\</option\>  
+\<option value="4"\>4 Stars\</option\>  
+\<option value="3"\>3 Stars\</option\>  
+\<option value="2"\>2 Stars\</option\>  
+\<option value="1"\>1 Star\</option\>  
+\</select\>  
+\</div\>  
+\<div id="adminReviewsList" role="region" aria-label="Admin Reviews Moderation List"\>\</div\>  
+\</div\>  
+\<div\>   
+\</div\>   
+\</section\>   
+\</main\>   
+  
+\<script\>   
+const DAILY\_THEMES = \[   
+{ day: 'Sunday', name: 'Royal Sapphire', navy: '\#1e3a8a', green: '\#0f766e', gold: '\#f59e0b', goldDark: '\#d97706', bg: '\#eff6ff' },   
+{ day: 'Monday', name: 'Emerald Classic', navy: '\#0c3559', green: '\#0a6c48', gold: '\#cca863', goldDark: '\#b38e46', bg: '\#f0f2f5' },   
+{ day: 'Tuesday', name: 'Teal Oasis', navy: '\#115e59', green: '\#047857', gold: '\#eab308', goldDark: '\#ca8a04', bg: '\#f0fdfa' },   
+{ day: 'Wednesday', name: 'Deep Indigo', navy: '\#312e81', green: '\#4338ca', gold: '\#fbbf24', goldDark: '\#d97706', bg: '\#eef2ff' },   
+{ day: 'Thursday', name: 'Forest Green', navy: '\#14532d', green: '\#15803d', gold: '\#d4af37', goldDark: '\#b8962e', bg: '\#f0fdf4' },   
+{ day: 'Friday', name: 'Blessed Gold & Green', navy: '\#064e3b', green: '\#059669', gold: '\#d4af37', goldDark: '\#b38e46', bg: '\#ecfdf5' },   
+{ day: 'Saturday', name: 'Warm Plum & Gold', navy: '\#4c1d95', green: '\#6d28d9', gold: '\#f59e0b', goldDark: '\#d97706', bg: '\#f5f3ff' }   
+\];   
+  
+function applyDailyTheme() {   
+const dayIdx = new Date().getDay();   
+const t = DAILY\_THEMES\[dayIdx\];   
+const root = document.documentElement.style;   
+root.setProperty('--navy', t.navy);   
+root.setProperty('--green', t.green);   
+root.setProperty('--gold', t.gold);   
+root.setProperty('--gold-dark', t.goldDark);   
+root.setProperty('--bg', t.bg);   
+document.getElementById('themeBadge').textContent = 'Theme: ' + t.day + ' — ' + t.name;   
+const wrap = document.getElementById('themeSwatches');   
+if (wrap) {   
+wrap.innerHTML = DAILY\_THEMES.map((th, i) =\> \`   
+\<div class="swatch ${i === dayIdx ? 'today' : ''}"\>   
+\<div class="swatch-bar" aria-hidden="true" style="background:linear-gradient(90deg, ${th.navy} 0%, ${th.green} 55%, ${th.gold} 100%);"\>\</div\>   
+\<div\>${th.day}\</div\>   
+\<div style="color:var(--muted);"\>${th.name}${i === dayIdx ? ' (Today)' : ''}\</div\>   
+\</div\>\`).join('');   
+}   
+}   
+applyDailyTheme();   
+  
+const SUPABASE\_URL = 'YOUR\_SUPABASE\_URL';   
+const SUPABASE\_ANON\_KEY = 'YOUR\_SUPABASE\_ANON\_KEY';   
+const ADMIN\_PIN = '786';   
+const COADMIN\_PIN = '13579';   
+let currentAttendanceRole = null;   
+const ATT\_STATUSES = \['Present', 'Absent', 'Holiday', 'Leave', 'Late'\];   
+const CRYPTO\_WALLETS = {   
+'USDT (TRC20)': 'YOUR\_USDT\_TRC20\_WALLET\_ADDRESS',   
+'USDT (BEP20)': 'YOUR\_USDT\_BEP20\_WALLET\_ADDRESS',   
+'USDT (ERC20)': 'YOUR\_USDT\_ERC20\_WALLET\_ADDRESS',   
+'BTC (Bitcoin)': 'YOUR\_BTC\_WALLET\_ADDRESS',   
+'ETH (Ethereum)': 'YOUR\_ETH\_WALLET\_ADDRESS'   
+};   
+  
+const isConfigured = SUPABASE\_URL \!== 'YOUR\_SUPABASE\_URL' && SUPABASE\_ANON\_KEY \!== 'YOUR\_SUPABASE\_ANON\_KEY';   
+const supabaseClient = isConfigured ? window.supabase.createClient(SUPABASE\_URL, SUPABASE\_ANON\_KEY) : null;   
+if (\!isConfigured) document.getElementById('configBanner').style.display = 'block';   
+  
+const attDateInput = document.getElementById('attDate');   
+attDateInput.value = new Date().toISOString().split('T')\[0\];   
+  
+let students = \[\];   
+let attendanceMap = {};   
+let allAttendanceRecords = \[\];   
+let feedbackList = \[\];   
+let noticesList = \[\];  
+let reviewsList = \[\];   
+  
+function escapeHtml(str) {   
+return String(str ?? '').replace(/&/g, '\&amp;').replace(/\</g, '\&lt;').replace(/\>/g, '\&gt;').replace(/"/g, '\&quot;');   
+}   
+function formatRollNumber(num) { return String(num).padStart(3, '0'); }   
+function getNextRollNumber(list) {   
+let maxNum = 0;   
+list.forEach(s =\> { const p = parseInt(s.roll\_number, 10); if (\!isNaN(p) && p \> maxNum) maxNum = p; });   
+return formatRollNumber(maxNum + 1);   
+}   
+function getStudyDuration(createdAt) {   
+if (\!createdAt) return 'New Student';   
+const days = Math.floor(Math.max(0, new Date() - new Date(createdAt)) / (1000 \* 60 \* 60 \* 24));   
+if (days === 0) return 'Joined today';   
+if (days \< 30) return days + (days === 1 ? ' day' : ' days');   
+const months = Math.floor(days / 30);   
+return months + (months === 1 ? ' month' : ' months');   
+}   
+function getInitials(name) {   
+const parts = (name || 'S').trim().split(/\\\\\\\\s+/);   
+return ((parts\[0\]?.\[0\] || '') + (parts\[1\]?.\[0\] || '')).toUpperCase() || 'S';   
+}   
+function togglePaymentDetails() {   
+const isCrypto = document.getElementById('payment\_method').value === 'Cryptocurrency';   
+document.getElementById('jazzcashDetails').style.display = isCrypto ? 'none' : 'block';   
+document.getElementById('cryptoDetails').style.display = isCrypto ? 'block' : 'none';   
+document.getElementById('cryptoNetworkWrap').style.display = isCrypto ? 'flex' : 'none';   
+document.getElementById('paymentRefLabel').textContent = isCrypto ? 'Transaction Hash (TxID)' : 'JazzCash Transaction ID (TID)';   
+if (isCrypto) updateCryptoAddress();   
+}   
+function updateCryptoAddress() {   
+const network = document.getElementById('crypto\_network').value;   
+document.getElementById('cryptoSelectedNetwork').textContent = network;   
+document.getElementById('cryptoWalletAddress').textContent = CRYPTO\_WALLETS\[network\] || 'YOUR\_WALLET\_ADDRESS';   
+}   
+function showTab(tabId, btn) {   
+document.querySelectorAll('.section').forEach(s =\> s.classList.remove('active'));   
+document.querySelectorAll('nav button').forEach(b =\> {   
+b.classList.remove('active');   
+b.setAttribute('aria-selected', 'false');   
+});   
+document.getElementById(tabId).classList.add('active');   
+btn.classList.add('active');   
+btn.setAttribute('aria-selected', 'true');   
+  
+// STAR RATING & PUBLIC REVIEWS  
+const STAR\_LABELS = { 1: 'Poor', 2: 'Fair', 3: 'Good', 4: 'Very Good', 5: 'Excellent' };  
+function setStarRating(val) {  
+ const rating = Math.min(5, Math.max(1, parseInt(val, 10) || 5));  
+ document.getElementById('rev\_rating').value = String(rating);  
+ const label = document.getElementById('starLabel');  
+ if (label) label.textContent = rating + ' / 5 — ' + (STAR\_LABELS\[rating\] || '');  
+ document.querySelectorAll('\#starPicker .star-btn').forEach(btn =\> {  
+ const bv = parseInt(btn.dataset.value, 10);  
+ btn.classList.toggle('active', bv \<= rating);  
+ btn.setAttribute('aria-pressed', bv === rating ? 'true' : 'false');  
+ });  
+}  
+function renderStars(rating) {  
+ const n = Math.min(5, Math.max(1, parseInt(rating, 10) || 0));  
+ return '★'.repeat(n) + '☆'.repeat(5 - n);  
+}  
+document.querySelectorAll('\#starPicker .star-btn').forEach(btn =\> {  
+ btn.addEventListener('click', () =\> setStarRating(btn.dataset.value));  
+});  
+const reviewFormEl = document.getElementById('reviewForm');  
+if (reviewFormEl) {  
+ reviewFormEl.addEventListener('submit', async (e) =\> {  
+ e.preventDefault();  
+ const statusEl = document.getElementById('reviewStatus');  
+ const payload = {  
+ rating: parseInt(document.getElementById('rev\_rating').value, 10) || 5,  
+ reviewer\_name: document.getElementById('rev\_name').value.trim(),  
+ role: document.getElementById('rev\_role').value,  
+ comment: document.getElementById('rev\_comment').value.trim()  
+ };  
+ if (\!payload.reviewer\_name || \!payload.comment) return;  
+ if (supabaseClient) {  
+ const { error } = await supabaseClient.from('reviews').insert(\[payload\]);  
+ if (error) {  
+ const list = getLocalReviews();  
+ list.unshift({ ...payload, id: crypto.randomUUID(), created\_at: new Date().toISOString() });  
+ setLocalReviews(list);  
+ }  
+ } else {  
+ const list = getLocalReviews();  
+ list.unshift({ ...payload, id: crypto.randomUUID(), created\_at: new Date().toISOString() });  
+ setLocalReviews(list);  
+ }  
+ e.target.reset();  
+ setStarRating(5);  
+ statusEl.className = 'status-msg ok';  
+ statusEl.textContent = 'Thank you\! Your review has been published and routed to the Admin Dashboard.';  
+ loadData();  
+ });  
+}  
+function renderPublicReviews() {  
+ const listEl = document.getElementById('publicReviewsList');  
+ const avgEl = document.getElementById('reviewAvgDisplay');  
+ const avgStarsEl = document.getElementById('reviewAvgStars');  
+ const countEl = document.getElementById('reviewCountDisplay');  
+ if (\!listEl) return;  
+ if (\!reviewsList.length) {  
+ if (avgEl) avgEl.textContent = '—';  
+ if (avgStarsEl) avgStarsEl.textContent = '☆☆☆☆☆';  
+ if (countEl) countEl.textContent = '0 reviews';  
+ listEl.innerHTML = '\<p style="color:var(--muted);font-size:0.88rem;"\>No reviews yet. Be the first to share your experience\!\</p\>';  
+ return;  
+ }  
+ const avg = reviewsList.reduce((sum, r) =\> sum + (Number(r.rating) || 0), 0) / reviewsList.length;  
+ if (avgEl) avgEl.textContent = avg.toFixed(1);  
+ if (avgStarsEl) avgStarsEl.textContent = renderStars(Math.round(avg));  
+ if (countEl) countEl.textContent = reviewsList.length + (reviewsList.length === 1 ? ' review' : ' reviews');  
+ listEl.innerHTML = reviewsList.map(r =\> \`  
+\<article class="review-card"\>  
+\<div class="review-card-head"\>  
+\<div\>\<strong\>${escapeHtml(r.reviewer\_name || 'Anonymous')}\</strong\> \<span style="color:var(--muted);font-size:0.84rem;"\>(${escapeHtml(r.role || 'Visitor')})\</span\>\</div\>  
+\<div class="star-display" aria-label="${escapeHtml(String(r.rating))} out of 5 stars"\>${renderStars(r.rating)}\</div\>  
+\</div\>  
+\<div style="font-size:0.9rem;white-space:pre-wrap;"\>${escapeHtml(r.comment)}\</div\>  
+\<div style="color:var(--muted);font-size:0.76rem;margin-top:0.35rem;"\>${r.created\_at ? new Date(r.created\_at).toLocaleString() : ''}\</div\>  
+\</article\>\`).join('');  
+}  
+function renderAdminReviews() {  
+ const listEl = document.getElementById('adminReviewsList');  
+ if (\!listEl) return;  
+ const filterVal = document.getElementById('revFilter')?.value || '';  
+ const filtered = filterVal ? reviewsList.filter(r =\> String(r.rating) === filterVal) : reviewsList;  
+ if (\!filtered.length) {  
+ listEl.innerHTML = '\<p style="color:var(--muted);font-size:0.88rem;"\>No public reviews found.\</p\>';  
+ return;  
+ }  
+ listEl.innerHTML = filtered.map(r =\> \`  
+\<article class="review-card"\>  
+\<div class="review-card-head"\>  
+\<div\>\<strong\>${escapeHtml(r.reviewer\_name || 'Anonymous')}\</strong\> \<span style="color:var(--muted);font-size:0.84rem;"\>(${escapeHtml(r.role || 'Visitor')})\</span\> \<span class="star-display"\>${renderStars(r.rating)}\</span\>\</div\>  
+\<div\>\<span style="color:var(--muted);font-size:0.78rem;"\>${r.created\_at ? new Date(r.created\_at).toLocaleString() : ''}\</span\> \<button type="button" class="btn-danger" aria-label="Delete review from ${escapeHtml(r.reviewer\_name || 'Anonymous')}" onclick="deleteReview('${escapeHtml(r.id)}')"\>Delete\</button\>\</div\>  
+\</div\>  
+\<div style="font-size:0.9rem;white-space:pre-wrap;"\>${escapeHtml(r.comment)}\</div\>  
+\</article\>\`).join('');  
+}  
+async function deleteReview(id) {  
+ if (currentAttendanceRole \!== 'admin') {  
+ const pin = prompt('Main Admin verification required. Enter Main Admin PIN to delete this review:');  
+ if (pin \!== ADMIN\_PIN) {  
+ alert('Access denied. Only the Main Admin can delete reviews.');  
+ return;  
+ }  
+ currentAttendanceRole = 'admin';  
+ }  
+ if (\!confirm('Permanently delete this public review?')) return;  
+ if (supabaseClient) await supabaseClient.from('reviews').delete().eq('id', id);  
+ else setLocalReviews(getLocalReviews().filter(r =\> r.id \!== id));  
+ loadData();  
+}  
+  
+loadData();   
+}   
+  
+function unlockAttendance() {   
+const pin = document.getElementById('attPinInput').value.trim();   
+const badge = document.getElementById('attRoleBadge');   
+const statusEl = document.getElementById('attendanceStatus');   
+if (pin === ADMIN\_PIN) currentAttendanceRole = 'Admin';   
+else if (pin === COADMIN\_PIN) currentAttendanceRole = 'Co-Admin';   
+else {   
+statusEl.className = 'status-msg err';   
+statusEl.setAttribute('role', 'alert');   
+statusEl.textContent = 'Invalid PIN. Use 13579 (Co-Admin) or 786 (Admin).';   
+return;   
+}   
+badge.textContent = 'Unlocked: ' + currentAttendanceRole;   
+badge.style.background = '\#dcfce7';   
+badge.style.color = '\#166534';   
+document.getElementById('attPinControls').style.display = 'none';   
+document.getElementById('attLockBtn').style.display = 'inline-block';   
+document.getElementById('btnSaveAllAtt').style.display = 'inline-block';   
+document.getElementById('btnMarkAllHoliday').style.display = 'inline-block';   
+document.getElementById('attPinInput').value = '';   
+statusEl.className = 'status-msg ok';   
+statusEl.setAttribute('role', 'status');   
+statusEl.textContent = 'Live attendance marking unlocked for ' + currentAttendanceRole + '.';   
+renderAttendance();   
+}   
+  
+function lockAttendance() {   
+currentAttendanceRole = null;   
+const badge = document.getElementById('attRoleBadge');   
+badge.textContent = 'Locked (View Only)';   
+badge.style.background = '\#e5e7eb';   
+badge.style.color = '\#374151';   
+document.getElementById('attPinControls').style.display = 'flex';   
+document.getElementById('attLockBtn').style.display = 'none';   
+document.getElementById('btnSaveAllAtt').style.display = 'none';   
+document.getElementById('btnMarkAllHoliday').style.display = 'none';   
+renderAttendance();   
+}   
+  
+const getLocalStudents = () =\> JSON.parse(localStorage.getItem('aqsa\_students') || '\[\]');   
+const setLocalStudents = (l) =\> localStorage.setItem('aqsa\_students', JSON.stringify(l));   
+const getLocalAttendanceAll = () =\> JSON.parse(localStorage.getItem('aqsa\_attendance') || '{}');   
+const setLocalAttendance = (d, m) =\> { const a = getLocalAttendanceAll(); a\[d\] = m; localStorage.setItem('aqsa\_attendance', JSON.stringify(a)); };   
+const getLocalFeedback = () =\> JSON.parse(localStorage.getItem('aqsa\_feedback') || '\[\]');   
+const setLocalFeedback = (l) =\> localStorage.setItem('aqsa\_feedback', JSON.stringify(l));   
+const getLocalNotices = () =\> JSON.parse(localStorage.getItem('aqsa\_notices') || '\[\]');   
+const setLocalNotices = (l) =\> localStorage.setItem('aqsa\_notices', JSON.stringify(l));  
+const getLocalReviews = () =\> JSON.parse(localStorage.getItem('aqsa\_reviews') || '\[\]');  
+const setLocalReviews = (l) =\> localStorage.setItem('aqsa\_reviews', JSON.stringify(l));   
+  
+async function loadData() {   
+const dateStr = attDateInput.value;   
+if (supabaseClient) {   
+const \[{ data: sData }, { data: aData }, { data: fData }, { data: nData }\] = await Promise.all(\[   
+supabaseClient.from('students').select('\*').order('roll\_number', { ascending: true }),   
+supabaseClient.from('attendance').select('\*').order('attendance\_date', { ascending: false }),   
+supabaseClient.from('feedback').select('\*').order('created\_at', { ascending: false }),   
+supabaseClient.from('notices').select('\*').order('created\_at', { ascending: false })   
+\]);   
+students = sData || \[\];   
+allAttendanceRecords = aData || \[\];   
+attendanceMap = {};   
+allAttendanceRecords.forEach(r =\> { if (r.attendance\_date === dateStr) attendanceMap\[r.student\_id\] = r.status; });   
+feedbackList = fData || \[\];   
+noticesList = nData || \[\];   
+} else {   
+students = getLocalStudents();   
+const allDates = getLocalAttendanceAll();   
+attendanceMap = allDates\[dateStr\] || {};   
+allAttendanceRecords = \[\];   
+Object.keys(allDates).sort().reverse().forEach(d =\> {   
+Object.entries(allDates\[d\]).forEach((\[student\_id, status\]) =\> allAttendanceRecords.push({ student\_id, attendance\_date: d, status }));   
+});   
+feedbackList = getLocalFeedback();   
+noticesList = getLocalNotices();  
+reviewsList = getLocalReviews();   
+}   
+renderPublicNotices();   
+renderAdminNotices();   
+renderPublicProfiles();   
+renderAttendance();   
+renderAdmin();   
+renderAdminFeedback();  
+renderPublicReviews();  
+renderAdminReviews();   
+}   
+  
+document.getElementById('studentIdForm').addEventListener('submit', async (e) =\> {   
+e.preventDefault();   
+const statusEl = document.getElementById('studentIdStatus');   
+const rollNumber = getNextRollNumber(students);   
+const fatherVal = document.getElementById('id\_father\_name').value.trim();   
+const payload = {   
+roll\_number: rollNumber,   
+full\_name: document.getElementById('id\_full\_name').value.trim(),   
+father\_name: fatherVal,   
+guardian\_name: fatherVal,   
+course: document.getElementById('id\_course').value,   
+gender: document.getElementById('id\_gender').value,   
+phone: document.getElementById('id\_phone').value.trim(),   
+monthly\_fee: document.getElementById('id\_fee').value.trim(),   
+mode: 'Online (Zoom)',   
+is\_public: true   
+};   
+if (supabaseClient) {   
+const { error } = await supabaseClient.from('students').insert(\[payload\]);   
+if (error) { statusEl.className = 'status-msg err'; statusEl.textContent = 'Error: ' + error.message; return; }   
+} else {   
+const list = getLocalStudents();   
+payload.roll\_number = getNextRollNumber(list);   
+list.push({ ...payload, id: crypto.randomUUID(), created\_at: new Date().toISOString() });   
+setLocalStudents(list);   
+}   
+e.target.reset();   
+statusEl.className = 'status-msg ok';   
+statusEl.textContent = 'Student Public ID created\! Roll \#' + payload.roll\_number + '. Name, Father Name & Course are public; Gender, Phone & Fee are kept private.';   
+loadData();   
+});   
+  
+function renderPublicNotices() {   
+const pub = noticesList.filter(n =\> n.is\_public \!== false);   
+const listEl = document.getElementById('publicNoticeList');   
+const previewEl = document.getElementById('topNoticePreview');   
+if (\!pub.length) {   
+listEl.innerHTML = '\<p style="color:var(--muted);"\>No public notices posted yet.\</p\>';   
+previewEl.innerHTML = '';   
+return;   
+}   
+listEl.innerHTML = pub.map(n =\> \`   
+\<article class="notice-card"\>   
+\<div class="notice-head"\>   
+\<h3 class="notice-title"\>${escapeHtml(n.title)}\</h3\>   
+\<span class="notice-date"\>${n.created\_at ? new Date(n.created\_at).toLocaleString() : ''}\</span\>   
+\</div\>   
+\<div class="notice-body"\>${escapeHtml(n.body)}\</div\>   
+\</article\>\`).join('');   
+const latest = pub\[0\];   
+previewEl.innerHTML = \`   
+\<article class="notice-card"\>   
+\<div class="notice-head"\>   
+\<h3 class="notice-title"\>Latest Notice: ${escapeHtml(latest.title)}\</h3\>   
+\<span class="pill-public"\>Public\</span\>   
+\</div\>   
+\<div class="notice-body"\>${escapeHtml(latest.body)}\</div\>   
+\</article\>\`;   
+}   
+  
+function renderAdminNotices() {   
+const listEl = document.getElementById('adminNoticeList');   
+document.getElementById('statNotices').textContent = noticesList.filter(n =\> n.is\_public \!== false).length;   
+if (\!noticesList.length) {   
+listEl.innerHTML = '\<p style="color:var(--muted);font-size:0.86rem;"\>No notices created yet.\</p\>';   
+return;   
+}   
+listEl.innerHTML = noticesList.map(n =\> {   
+const isPub = n.is\_public \!== false;   
+const safeTitle = escapeHtml(n.title);   
+return \`   
+\<article class="notice-card ${isPub ? '' : 'hidden-notice'}"\>   
+\<div class="notice-head"\>   
+\<div\>   
+\<h4 class="notice-title" style="display:inline;"\>${safeTitle}\</h4\>   
+\<span class="${isPub ? 'pill-public' : 'pill-private'}" style="margin-left:0.4rem;"\>${isPub ? 'Public (ON)' : 'Hidden (OFF)'}\</span\>   
+\</div\>   
+\<div style="display:flex;gap:0.4rem;align-items:center;"\>   
+\<button type="button" class="btn-sm" aria-label="${isPub ? 'Hide notice ' : 'Make notice public: '}${safeTitle}" onclick="toggleNoticeVisibility('${escapeHtml(n.id)}', ${\!isPub})"\>${isPub ? 'Hide' : 'Make Public'}\</button\>   
+\<button type="button" class="btn-danger" aria-label="Delete notice ${safeTitle}" onclick="deleteNotice('${escapeHtml(n.id)}')"\>Delete\</button\>   
+\</div\>   
+\</div\>   
+\<div class="notice-body"\>${escapeHtml(n.body)}\</div\>   
+\<div class="notice-date" style="margin-top:0.35rem;"\>${n.created\_at ? new Date(n.created\_at).toLocaleString() : ''}\</div\>   
+\</article\>\`;   
+}).join('');   
+}   
+  
+document.getElementById('noticeForm').addEventListener('submit', async (e) =\> {   
+e.preventDefault();   
+const statusEl = document.getElementById('noticeStatus');   
+const payload = {   
+title: document.getElementById('notice\_title').value.trim(),   
+body: document.getElementById('notice\_body').value.trim(),   
+is\_public: document.getElementById('notice\_is\_public').checked   
+};   
+if (supabaseClient) {   
+const { error } = await supabaseClient.from('notices').insert(\[payload\]);   
+if (error) { statusEl.className = 'status-msg err'; statusEl.textContent = 'Error: ' + error.message; return; }   
+} else {   
+const list = getLocalNotices();   
+list.unshift({ ...payload, id: crypto.randomUUID(), created\_at: new Date().toISOString() });   
+setLocalNotices(list);   
+}   
+e.target.reset();   
+document.getElementById('notice\_is\_public').checked = true;   
+statusEl.className = 'status-msg ok';   
+statusEl.textContent = payload.is\_public ? 'Notice published publicly\!' : 'Notice saved as hidden draft.';   
+loadData();   
+});   
+  
+async function toggleNoticeVisibility(id, makePublic) {   
+if (supabaseClient) await supabaseClient.from('notices').update({ is\_public: makePublic }).eq('id', id);   
+else setLocalNotices(getLocalNotices().map(n =\> n.id === id ? { ...n, is\_public: makePublic } : n));   
+loadData();   
+}   
+  
+async function deleteNotice(id) {   
+if (\!confirm('Delete this notice?')) return;   
+if (supabaseClient) await supabaseClient.from('notices').delete().eq('id', id);   
+else setLocalNotices(getLocalNotices().filter(n =\> n.id \!== id));   
+loadData();   
+}   
+  
+document.getElementById('admissionForm').addEventListener('submit', async (e) =\> {   
+e.preventDefault();   
+const statusEl = document.getElementById('admissionStatus');   
+const paymentMethod = document.getElementById('payment\_method').value;   
+const rollNumber = getNextRollNumber(students);   
+const fatherVal = document.getElementById('guardian\_name').value.trim();   
+const payload = {   
+roll\_number: rollNumber,   
+full\_name: document.getElementById('full\_name').value.trim(),   
+father\_name: fatherVal,   
+guardian\_name: fatherVal,   
+age: document.getElementById('age').value ? Number(document.getElementById('age').value) : null,   
+gender: document.getElementById('gender').value,   
+phone: document.getElementById('phone').value.trim(),   
+monthly\_fee: document.getElementById('monthly\_fee').value.trim() || null,   
+email: document.getElementById('email').value.trim(),   
+course: document.getElementById('course').value,   
+mode: document.getElementById('mode').value,   
+preferred\_time: document.getElementById('preferred\_time').value.trim(),   
+payment\_method: paymentMethod,   
+crypto\_network: paymentMethod === 'Cryptocurrency' ? document.getElementById('crypto\_network').value : null,   
+payment\_reference: document.getElementById('payment\_reference').value.trim() || null,   
+is\_public: true,   
+notes: document.getElementById('notes').value.trim()   
+};   
+if (supabaseClient) {   
+const { error } = await supabaseClient.from('students').insert(\[payload\]);   
+if (error) { statusEl.className = 'status-msg err'; statusEl.textContent = 'Error: ' + error.message; return; }   
+} else {   
+const list = getLocalStudents();   
+payload.roll\_number = getNextRollNumber(list);   
+list.push({ ...payload, id: crypto.randomUUID(), created\_at: new Date().toISOString() });   
+setLocalStudents(list);   
+}   
+e.target.reset();   
+togglePaymentDetails();   
+statusEl.className = 'status-msg ok';   
+statusEl.textContent = 'Admission submitted\! Assigned Roll Number: ' + payload.roll\_number;   
+loadData();   
+});   
+  
+document.getElementById('feedbackForm').addEventListener('submit', async (e) =\> {   
+e.preventDefault();   
+const statusEl = document.getElementById('feedbackStatus');   
+const payload = {   
+sender\_name: document.getElementById('fb\_name').value.trim() || 'Anonymous',   
+roll\_number: document.getElementById('fb\_roll').value.trim() || null,   
+role: document.getElementById('fb\_role').value,   
+category: document.getElementById('fb\_category').value,   
+message: document.getElementById('fb\_message').value.trim()   
+};   
+if (supabaseClient) {   
+const { error } = await supabaseClient.from('feedback').insert(\[payload\]);   
+if (error) { statusEl.className = 'status-msg err'; statusEl.textContent = 'Error: ' + error.message; return; }   
+} else {   
+const list = getLocalFeedback();   
+list.unshift({ ...payload, id: crypto.randomUUID(), created\_at: new Date().toISOString() });   
+setLocalFeedback(list);   
+}   
+e.target.reset();   
+statusEl.className = 'status-msg ok';   
+statusEl.textContent = 'Thank you\! Your private feedback has been sent to the Admin Dashboard only.';   
+loadData();   
+});   
+  
+function renderPublicProfiles() {   
+const grid = document.getElementById('profileGrid');   
+const query = (document.getElementById('profileSearch').value || '').toLowerCase();   
+const filtered = students.filter(s =\> {   
+if (s.is\_public === false) return false;   
+const fname = (s.father\_name || s.guardian\_name || '').toLowerCase();   
+return (s.full\_name || '').toLowerCase().includes(query) ||   
+fname.includes(query) ||   
+(s.roll\_number || '').toLowerCase().includes(query) ||   
+(s.course || '').toLowerCase().includes(query);   
+});   
+if (\!filtered.length) {   
+grid.innerHTML = '\<p style="color:var(--muted);"\>No public student profiles found yet.\</p\>';   
+return;   
+}   
+grid.innerHTML = filtered.map(s =\> {   
+const fatherDisplay = s.father\_name || s.guardian\_name || '—';   
+const records = allAttendanceRecords.filter(r =\> r.student\_id === s.id);   
+const counts = { Present: 0, Absent: 0, Holiday: 0, Leave: 0, Late: 0 };   
+records.forEach(r =\> {   
+const st = r.status === 'Excused' ? 'Leave' : r.status;   
+if (counts\[st\] \!== undefined) counts\[st\]++;   
+});   
+const countedDays = counts.Present + counts.Absent + counts.Late;   
+const rate = countedDays ? Math.round(((counts.Present + counts.Late) / countedDays) \* 100) + '%' : '—';   
+return \`   
+\<article class="fb-profile"\>   
+\<div class="fb-cover"\>\<span class="fb-roll-pill"\>ID \#${escapeHtml(s.roll\_number || '001')}\</span\>\</div\>   
+\<div class="fb-avatar-wrap"\>\<div class="fb-avatar" aria-hidden="true"\>${escapeHtml(getInitials(s.full\_name))}\</div\>\</div\>   
+\<div class="fb-body"\>   
+\<h3 class="fb-name"\>${escapeHtml(s.full\_name)}\</h3\>   
+\<div class="fb-father"\>\<strong\>Father Name:\</strong\> ${escapeHtml(fatherDisplay)}\</div\>   
+\<div class="fb-course"\>${escapeHtml(s.course)}\</div\>   
+\<div class="fb-meta"\>   
+\<div\>\<strong\>Study Duration:\</strong\> ${escapeHtml(getStudyDuration(s.created\_at))}\</div\>   
+\<div style="margin-top:0.45rem;"\>\<strong\>Live Attendance Record:\</strong\> ${rate} present\</div\>   
+\<div class="att-summary"\>   
+\<div class="att-pill p-present"\>\<span class="n"\>${counts.Present}\</span\>Present\</div\>   
+\<div class="att-pill p-absent"\>\<span class="n"\>${counts.Absent}\</span\>Absent\</div\>   
+\<div class="att-pill p-holiday"\>\<span class="n"\>${counts.Holiday}\</span\>Holiday\</div\>   
+\<div class="att-pill p-leave"\>\<span class="n"\>${counts.Leave}\</span\>Leave\</div\>   
+\<div class="att-pill p-late"\>\<span class="n"\>${counts.Late}\</span\>Late\</div\>   
+\</div\>   
+\</div\>   
+\</div\>   
+\</article\>\`;   
+}).join('');   
+}   
+  
+function renderAttendance() {   
+const tbody = document.getElementById('attendanceBody');   
+if (\!students.length) {   
+tbody.innerHTML = '\<tr\>\<td colspan="6" style="color:var(--muted);"\>No students enrolled yet.\</td\>\</tr\>';   
+return;   
+}   
+tbody.innerHTML = students.map(s =\> {   
+const rawStatus = attendanceMap\[s.id\] || 'Present';   
+const val = rawStatus === 'Excused' ? 'Leave' : rawStatus;   
+const safeName = escapeHtml(s.full\_name);   
+const buttons = ATT\_STATUSES.map(st =\> \`   
+\<button type="button"   
+class="att-btn ${val === st ? 'active-' + st : ''}"   
+aria-label="Mark ${safeName} as ${st}"   
+aria-pressed="${val === st ? 'true' : 'false'}"   
+${currentAttendanceRole ? '' : 'disabled style="opacity:0.45;cursor:not-allowed;"'}   
+onclick="markLiveAttendance('${escapeHtml(s.id)}', '${st}')"\>${st}\</button\>\`).join('');   
+return \`\<tr\>   
+\<td\>\<strong\>\#${escapeHtml(s.roll\_number || '001')}\</strong\>\</td\>   
+\<td\>\<strong\>${safeName}\</strong\>\</td\>   
+\<td\>${escapeHtml(s.course)}\</td\>   
+\<td\>${escapeHtml(s.mode || 'Online (Zoom)')}\</td\>   
+\<td\>\<span class="badge badge-${escapeHtml(val)}"\>${escapeHtml(val)}\</span\>\</td\>   
+\<td\>\<div class="att-btn-group" role="group" aria-label="Attendance status for ${safeName}"\>${buttons}\</div\>\</td\>   
+\</tr\>\`;   
+}).join('');   
+}   
+  
+async function markLiveAttendance(studentId, status) {   
+if (\!currentAttendanceRole) return;   
+const dateStr = attDateInput.value;   
+const statusEl = document.getElementById('attendanceStatus');   
+attendanceMap\[studentId\] = status;   
+if (supabaseClient) {   
+const { error } = await supabaseClient.from('attendance').upsert(   
+\[{ student\_id: studentId, attendance\_date: dateStr, status, marked\_by: currentAttendanceRole }\],   
+{ onConflict: 'student\_id,attendance\_date' }   
+);   
+if (error) { statusEl.className = 'status-msg err'; statusEl.textContent = 'Error saving: ' + error.message; return; }   
+} else {   
+setLocalAttendance(dateStr, { ...attendanceMap });   
+}   
+statusEl.className = 'status-msg ok';   
+statusEl.textContent = 'Live update saved (' + status + ') by ' + currentAttendanceRole + ' for ' + dateStr + '.';   
+renderAttendance();   
+loadData();   
+}   
+  
+async function markAllAs(status) {   
+if (\!currentAttendanceRole || \!students.length) return;   
+if (\!confirm('Mark all students as ' + status + ' for ' + attDateInput.value + '?')) return;   
+const dateStr = attDateInput.value;   
+const records = \[\];   
+const newMap = {};   
+students.forEach(s =\> {   
+records.push({ student\_id: s.id, attendance\_date: dateStr, status, marked\_by: currentAttendanceRole });   
+newMap\[s.id\] = status;   
+});   
+const statusEl = document.getElementById('attendanceStatus');   
+if (supabaseClient) {   
+const { error } = await supabaseClient.from('attendance').upsert(records, { onConflict: 'student\_id,attendance\_date' });   
+if (error) { statusEl.className = 'status-msg err'; statusEl.textContent = 'Error: ' + error.message; return; }   
+} else {   
+setLocalAttendance(dateStr, newMap);   
+}   
+statusEl.className = 'status-msg ok';   
+statusEl.textContent = 'All students marked as ' + status + ' by ' + currentAttendanceRole + '.';   
+loadData();   
+}   
+  
+attDateInput.addEventListener('change', loadData);   
+  
+async function saveAttendance() {   
+if (\!currentAttendanceRole) return;   
+const statusEl = document.getElementById('attendanceStatus');   
+const dateStr = attDateInput.value;   
+if (\!students.length) return;   
+const records = \[\];   
+const newMap = {};   
+students.forEach(s =\> {   
+const st = attendanceMap\[s.id\] || 'Present';   
+records.push({ student\_id: s.id, attendance\_date: dateStr, status: st, marked\_by: currentAttendanceRole });   
+newMap\[s.id\] = st;   
+});   
+if (supabaseClient) {   
+const { error } = await supabaseClient.from('attendance').upsert(records, { onConflict: 'student\_id,attendance\_date' });   
+if (error) { statusEl.className = 'status-msg err'; statusEl.textContent = 'Error: ' + error.message; return; }   
+} else {   
+setLocalAttendance(dateStr, newMap);   
+}   
+statusEl.className = 'status-msg ok';   
+statusEl.textContent = 'All attendance saved for ' + dateStr + ' by ' + currentAttendanceRole + '.';   
+loadData();   
+}   
+  
+function renderAdmin() {   
+const query = (document.getElementById('searchInput').value || '').toLowerCase();   
+document.getElementById('statTotal').textContent = students.length;   
+document.getElementById('statOnline').textContent = students.filter(s =\> s.mode === 'Online (Zoom)').length;   
+document.getElementById('statInPerson').textContent = students.filter(s =\> s.mode === 'In-Person').length;   
+const marked = Object.values(attendanceMap).filter(v =\> v === 'Present' || v === 'Absent' || v === 'Late');   
+document.getElementById('statPresentRate').textContent = marked.length ? Math.round((marked.filter(v =\> v === 'Present' || v === 'Late').length / marked.length) \* 100) + '%' : '—';   
+document.getElementById('statFeedback').textContent = feedbackList.length;  
+const statRevEl = document.getElementById('statReviews'); if (statRevEl) statRevEl.textContent = reviewsList.length;   
+const filtered = students.filter(s =\> {   
+const fname = (s.father\_name || s.guardian\_name || '').toLowerCase();   
+return (s.roll\_number || '').toLowerCase().includes(query) ||   
+(s.full\_name || '').toLowerCase().includes(query) ||   
+fname.includes(query) ||   
+(s.course || '').toLowerCase().includes(query) ||   
+(s.gender || '').toLowerCase().includes(query) ||   
+(s.phone || '').toLowerCase().includes(query);   
+});   
+const tbody = document.getElementById('adminStudentsBody');   
+if (\!filtered.length) {   
+tbody.innerHTML = '\<tr\>\<td colspan="9" style="color:var(--muted);"\>No matching students found.\</td\>\</tr\>';   
+return;   
+}   
+tbody.innerHTML = filtered.map(s =\> {   
+const isPub = s.is\_public \!== false;   
+const safeName = escapeHtml(s.full\_name);   
+return \`\<tr\>   
+\<td\>\<strong\>\#${escapeHtml(s.roll\_number || '001')}\</strong\>\</td\>   
+\<td\>\<strong\>${safeName}\</strong\>\</td\>   
+\<td\>${escapeHtml(s.father\_name || s.guardian\_name || '—')}\</td\>   
+\<td\>${escapeHtml(s.course)}\</td\>   
+\<td\>${escapeHtml(s.gender || '—')}\</td\>   
+\<td\>${escapeHtml(s.phone || '—')}\</td\>   
+\<td\>${escapeHtml(s.monthly\_fee || '—')}\</td\>   
+\<td\>   
+\<button type="button" class="btn-sm" aria-label="${isPub ? 'Hide public profile for ' : 'Show public profile for '}${safeName}" onclick="toggleStudentVisibility('${escapeHtml(s.id)}', ${\!isPub})"\>   
+${isPub ? 'Public (Hide)' : 'Private (Show)'}   
+\</button\>   
+\</td\>   
+\<td\>\<button type="button" class="btn-danger" aria-label="Remove student ${safeName}" onclick="deleteStudent('${escapeHtml(s.id)}')"\>Remove\</button\>\</td\>   
+\</tr\>\`;   
+}).join('');   
+}   
+  
+async function toggleStudentVisibility(id, makePublic) {   
+if (supabaseClient) await supabaseClient.from('students').update({ is\_public: makePublic }).eq('id', id);   
+else setLocalStudents(getLocalStudents().map(s =\> s.id === id ? { ...s, is\_public: makePublic } : s));   
+loadData();   
+}   
+  
+function renderAdminFeedback() {   
+const listEl = document.getElementById('adminFeedbackList');   
+const filterCat = document.getElementById('fbFilter').value;   
+const filtered = filterCat ? feedbackList.filter(f =\> f.category === filterCat) : feedbackList;   
+if (\!filtered.length) { listEl.innerHTML = '\<p style="color:var(--muted);font-size:0.88rem;"\>No private suggestions or feedback submitted yet.\</p\>'; return; }   
+listEl.innerHTML = filtered.map(f =\> \`   
+\<article class="fb-item"\>   
+\<div class="fb-item-head"\>   
+\<div\>\<strong\>${escapeHtml(f.sender\_name || 'Anonymous')}\</strong\> \<span style="color:var(--muted);"\>(${escapeHtml(f.role)}${f.roll\_number ? ' • Roll \#' + escapeHtml(f.roll\_number) : ''})\</span\> \<span class="fb-tag"\>${escapeHtml(f.category)}\</span\>\</div\>   
+\<div\>\<span style="color:var(--muted);font-size:0.78rem;"\>${f.created\_at ? new Date(f.created\_at).toLocaleString() : ''}\</span\> \<button type="button" class="btn-danger" aria-label="Delete feedback from ${escapeHtml(f.sender\_name || 'Anonymous')}" onclick="deleteFeedback('${escapeHtml(f.id)}')"\>Delete\</button\>\</div\>   
+\</div\>   
+\<div style="font-size:0.9rem;white-space:pre-wrap;"\>${escapeHtml(f.message)}\</div\>   
+\</article\>\`).join('');   
+}   
+  
+async function deleteStudent(id) {   
+if (\!confirm('Remove this student?')) return;   
+if (supabaseClient) await supabaseClient.from('students').delete().eq('id', id);   
+else setLocalStudents(getLocalStudents().filter(s =\> s.id \!== id));   
+loadData();   
+}   
+async function deleteFeedback(id) {   
+if (\!confirm('Delete this private feedback entry?')) return;   
+if (supabaseClient) await supabaseClient.from('feedback').delete().eq('id', id);   
+else setLocalFeedback(getLocalFeedback().filter(f =\> f.id \!== id));   
+loadData();   
+}   
+  
+loadData();   
+\</script\>   
+\</body\>   
+\</html\>
